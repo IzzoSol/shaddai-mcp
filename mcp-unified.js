@@ -41,6 +41,7 @@ const ecoWorkflows = require('./lib/eco-workflows');
 const ecoBridge = require('./lib/eco-bridge');
 const ecoCommunity = require('./lib/eco-community');
 const ecoBrain = require('./lib/eco-brain');
+const moneyRegistry = require('./lib/money-registry');
 
 const VERSION = '1.7.3';
 
@@ -206,6 +207,18 @@ const API_KEY = process.env.SHADDAI_API_KEY || ''; // optional — gate access t
 //    trusted channel, but create_agent / set_spend_policy / revoke move money —
 //    so they should not be exposed by default.
 const MONEY_ENABLED = String(process.env.SHADDAI_ENABLE_MONEY || '').toLowerCase() === '1' || String(process.env.SHADDAI_ENABLE_MONEY || '').toLowerCase() === 'true';
+// 3) Shared money registry (data/money-registry.json via lib/money-registry.js).
+//    Replaces the old 4-name regex gate. Classes money | money_adjacent | cost | read.
+//    Unknown value-looking tools are denied until classified; a registry that fails
+//    to load/validate fails CLOSED for money / money_adjacent / cost.
+//    Workflow-origin money steps also need SHADDAI_ENABLE_WORKFLOW_MONEY=1.
+const WORKFLOW_MONEY_ENABLED = moneyRegistry.envOn(process.env.SHADDAI_ENABLE_WORKFLOW_MONEY);
+const MONEY_REGISTRY = moneyRegistry.loadRegistry();
+if (!MONEY_REGISTRY.ok) process.stderr.write('[money-guard] registry NOT loaded (' + MONEY_REGISTRY.error + ') — failing closed for money/money_adjacent/cost\n');
+else if (MONEY_REGISTRY.malformed.size) process.stderr.write('[money-guard] ' + MONEY_REGISTRY.malformed.size + ' malformed registry entr(y/ies) — those tools are denied\n');
+// Session identity for this stdio server. Workflow steps inherit it via ctx; it is
+// never taken from tool arguments.
+const SESSION_UID = process.env.SHADDAI_MCP_UID || 'stdio-operator';
 
 // 4) Lightweight token bucket: cap tools/call throughput so a runaway client
 //    cannot drain paid `/api/ask` quota or hammer the API.
@@ -1135,15 +1148,39 @@ function fmtLedger(entries) {
 }
 
 // ── Tool execution ───────────────────────────────────────────────────────────
-async function callTool(name, args) {
+// Shared money guard — runs for EVERY call path into callTool: stdio tools/call,
+// dynamic backend dispatch, and workflow steps (ctx.origin === 'workflow').
+// ctx is a separate parameter, never read from tool args, so it cannot be spoofed
+// by a caller. Returns { allow, reason, class, args }.
+function normalizeCtx(ctx) {
+  const c = Object.assign({}, ctx || {});
+  c.origin = c.origin === 'workflow' ? 'workflow' : 'stdio';
+  c.user_id = String(c.user_id || SESSION_UID);
+  return c;
+}
+function moneyGuard(name, args, ctx) {
+  const t = TOOLS.find(x => x.name === name);
+  const isBackend = BACKEND_TOOL_NAMES.has(name);
+  const d = moneyRegistry.decide({
+    name, description: t && t.description, origin: ctx.origin, isBackend,
+    moneyEnabled: MONEY_ENABLED, workflowMoneyEnabled: WORKFLOW_MONEY_ENABLED,
+  }, MONEY_REGISTRY);
+  const ev = { tool: name, class: d.class, code: d.code, origin: ctx.origin, caller: ctx.user_id, workflow_id: ctx.workflow_id, backend: isBackend, args };
+  if (!d.allow) { moneyRegistry.audit(Object.assign({ event: 'deny' }, ev)); return d; }
+  if (d.class === 'money' || d.class === 'money_adjacent') moneyRegistry.audit(Object.assign({ event: 'allow' }, ev));
+  d.args = moneyRegistry.bindIdentity(args, ctx, d.class);
+  return d;
+}
+
+async function callTool(name, args, ctx) {
   args = args || {};
+  ctx = normalizeCtx(ctx);
   await loadBackendTools();
 
-  // Least-privilege gate: money tools refuse unless the operator explicitly
-  // enabled them (SHADDAI_ENABLE_MONEY=1). Defensive default (PIKADON).
-  if (!MONEY_ENABLED && /^shaddai_(create_agent|set_spend_policy|revoke_agent|get_agent_ledger)$/.test(name)) {
-    throw new Error('Money tools are disabled by default (PIKADON). To enable, set SHADDAI_ENABLE_MONEY=1 in the server env.');
-  }
+  // Least-privilege money gate (PIKADON) — shared registry, see lib/money-registry.js.
+  const guard = moneyGuard(name, args, ctx);
+  if (!guard.allow) throw new Error(guard.reason);
+  args = guard.args;
 
   if (name === 'shaddai_list_agents') return AGENTS_INFO;
 
@@ -1219,6 +1256,7 @@ async function callTool(name, args) {
       '  MCP tools loaded: ' + TOOLS.length + '\\n' +
       '  NVIDIA skill tools: ' + NVIDIA_TOOL_NAMES.size + '\\n' +
       '  Money gate: ' + (MONEY_ENABLED ? 'ON' : 'OFF') + '\\n' +
+      '  Money registry: ' + (MONEY_REGISTRY.ok ? 'ok (' + MONEY_REGISTRY.tools.size + ' classified' + (MONEY_REGISTRY.malformed.size ? ', ' + MONEY_REGISTRY.malformed.size + ' malformed' : '') + ')' : 'FAILED — fail closed') + '\\n' +
       '  Rate limit: ' + RATE_MAX_PER_SEC + '/s\\n' +
       '  Backend tool names cached: ' + BACKEND_TOOL_NAMES.size;
   }
@@ -2165,7 +2203,8 @@ async function callTool(name, args) {
   }
 
   if (name === 'workflow_run') {
-    const exec = await ecoWorkflows.run(args.workflow_id, parseJSON(args.context, {}));
+    // Steps run with the THREADED identity of this call (ctx), never args.context.user_id.
+    const exec = await ecoWorkflows.run(args.workflow_id, parseJSON(args.context, {}), { origin: 'workflow', user_id: ctx.user_id });
     if (exec.error) return 'workflow_run: ' + exec.error;
     const lines = [exec.status.toUpperCase() + ' — ' + exec.name + ' (' + exec.steps_completed + '/' + exec.step_results.length + ' steps)'];
     exec.step_results.forEach((s) => lines.push('  step ' + s.step + ' ' + s.tool + ': ' + String(s.output || s.error || '').split('\n')[0].slice(0, 90)));
@@ -2314,7 +2353,7 @@ function paywallGate(tool, userId) {
   return '402 PAYMENT_REQUIRED — ' + tool + ' costs ' + price.toFixed(2) + ' USDC and free quota (' + FREE_TIER_PER_DAY + '/day) is exhausted for ' + userId + '. Create intent: x402_intent tool=' + tool + ', pay the solana: link, then x402_confirm.';
 }
 
-ecoWorkflows.setRunner((tool, args) => callTool(tool, args));
+ecoWorkflows.setRunner((tool, args, ctx) => callTool(tool, args, ctx));
 
 ecoScheduler.register('zerox.watch', async (data) => {
   const p = await cachedPrice(data.symbol || 'BTC');
