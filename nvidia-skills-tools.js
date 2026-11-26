@@ -127,7 +127,10 @@ function nvidiaSkills(a, opts) {
   try {
     body = fs.readFileSync(file, 'utf8');
   } catch (e) {
-    return { ok: false, error: `Could not read SKILL.md for "${entry.id}" at ${file}: ${(e && e.message) || e}` };
+    const hint = e && e.code === 'ENOENT'
+      ? ` Skill bodies are read from SHADDAI_NVIDIA_SKILLS_ROOT (currently ${skillsRoot()}). Point that env var at a directory containing <skill-id>/SKILL.md.`
+      : '';
+    return { ok: false, error: `Could not read SKILL.md for "${entry.id}" at ${file}: ${(e && e.message) || e}.${hint}` };
   }
 
   const meta = JSON.stringify({ ...entry, skillFile: file }, null, 2);

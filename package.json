@@ -11,7 +11,8 @@
   },
   "scripts": {
     "test": "node mcp-server-rag.js --self-test",
-    "test:nvidia": "node test-nvidia-unified.js"
+    "test:nvidia": "node test-nvidia-unified.js",
+    "test:nvidia-unit": "node test/nvidia-skills-unit.test.js"
   },
   "keywords": [
     "mcp",

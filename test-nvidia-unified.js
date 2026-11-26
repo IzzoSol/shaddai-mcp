@@ -53,6 +53,7 @@ const textOf = (r) => ((r && r.result && r.result.content) || []).map((c) => c.t
       ...process.env,
       SHADDAI_API_URL: 'http://127.0.0.1:9',
       SHADDAI_RATE_PER_SEC: '1000',
+      SHADDAI_NVIDIA_SKILLS_ROOT: path.join(__dirname, 'test', 'fixtures', 'nvidia-skills'),
     },
   });
   proc.stderr.on('data', () => {});

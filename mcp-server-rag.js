@@ -408,7 +408,15 @@ async function selfTest(full) {
   const fail = (m) => { results.push(`  [FAIL] ${m}`); };
 
   const rpc = (obj) => new Promise((resolve) => {
-    const child = spawn(process.execPath, [__filename], { stdio: ['pipe', 'pipe', 'inherit'] });
+    const child = spawn(process.execPath, [__filename], {
+      stdio: ['pipe', 'pipe', 'inherit'],
+      env: {
+        ...process.env,
+        // Offline self-test: use vendored fixtures so this does not depend on
+        // a locally installed skill catalog at ~/.agents/skills.
+        SHADDAI_NVIDIA_SKILLS_ROOT: path.join(__dirname, 'test', 'fixtures', 'nvidia-skills'),
+      },
+    });
     let buf = '';
     child.stdout.on('data', (d) => {
       buf += d.toString();
