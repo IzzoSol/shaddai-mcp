@@ -1,0 +1,1090 @@
+{
+  "agent": "PIKADON",
+  "generatedAt": "2026-08-22T14:54:52.573Z",
+  "digests": [
+    {
+      "name": "invisible_online",
+      "agent": "PIKADON",
+      "engine": "extractive-v1",
+      "videoId": null,
+      "url": null,
+      "words": 3662,
+      "durationSec": 1465,
+      "tsMode": "estimate",
+      "generatedAt": "2026-08-22T14:54:52.219Z",
+      "contentHash": "5b73c6e51627",
+      "title": "So, you want to be untraceable online, completely invisible, a digital ghost, no small",
+      "thesis": "Fun fact, in leaked rules for the Xkey score program, the NSA literally flags people who just visit privacy websites, like you searched for tour or read about Linux and boom, you're marked as an extremist.",
+      "chapters": [
+        {
+          "idx": 1,
+          "label": "Every · Well · Here",
+          "t0": 0,
+          "t1": 320,
+          "insights": [
+            {
+              "text": "You post, you browse, you lurk, my favorite, and no one, not your ISP, not Google, not even the NSA's top secret Utah database, can figure out who, what, or where you are.",
+              "t": 80,
+              "tsEstimate": true
+            },
+            {
+              "text": "But keep in mind that whatever your end goal here is, if you're trying to hide from advertisers and nosy companies, or if you're trying to dodge the CIA, the FBI, the NSA, the PTA, and every other three-letter agency, the steps are going to differ a lot depen…",
+              "t": 138,
+              "tsEstimate": true
+            },
+            {
+              "text": "But if you're aiming to be a internet ninja that even the NSA can't catch, well, in the US, that's like trying to win a game against someone with a thermal drone and a pack of blood hounds.",
+              "t": 172,
+              "tsEstimate": true
+            },
+            {
+              "text": "Fun fact, in leaked rules for the Xkey score program, the NSA literally flags people who just visit privacy websites, like you searched for tour or read about Linux and boom, you're marked as an extremist.",
+              "t": 189,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "Fun fact, in leaked rules for the Xkey score program, the NSA literally flags people who just visit privacy websites, like you searched for tour or read about Linux and boom, you're marked as an extremist.",
+            "t": 189,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 2,
+          "label": "Had · Account · Named",
+          "t0": 320,
+          "t1": 640,
+          "insights": [
+            {
+              "text": "If an investigator sees logs of a device named FBI surveillance car number four, actually that might be pretty funny, but you get my point.",
+              "t": 335,
+              "tsEstimate": true
+            },
+            {
+              "text": "If you can consider a dedicated router or a special gadget that forces all your traffic through an immity networks by default, there are projects like the tour routers you can build on a Raspberry Pi called a tour box that will funnel everything through tour.",
+              "t": 345,
+              "tsEstimate": true
+            },
+            {
+              "text": "Running Windows 11 with your named user account while trying to remain untraceable is like if I wore a name tag right now saying my full name.",
+              "t": 377,
+              "tsEstimate": true
+            },
+            {
+              "text": "On the other hand, some VPN providers have proven their no log policy in court, and I'm not going to name Jordan specifically, but a certainish VPN, that was my attempt at a Swedish accent, was raided by the police and they had to leave because they straight…",
+              "t": 574,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "Running Windows 11 with your named user account while trying to remain untraceable is like if I wore a name tag right now saying my full name.",
+            "t": 377,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 3,
+          "label": "Floppy · Web · Ve",
+          "t0": 640,
+          "t1": 960,
+          "insights": [
+            {
+              "text": "Whether you're trying to run a web scraper for whatever reason, to each their own, trying to access geolock stuff without any of the fluff that comes with other services, or you just want to browse stuff anonymously, Floppy Data has you covered with one of th…",
+              "t": 777,
+              "tsEstimate": true
+            },
+            {
+              "text": "And with pricing that starts at 90 cents a gig, if you're looking for a proxy, look no further than Floppy Data.",
+              "t": 804,
+              "tsEstimate": true
+            },
+            {
+              "text": "You're practically a secret agent now, but you open up a browser and you log into a personal Gmail or Facebook account.",
+              "t": 831,
+              "tsEstimate": true
+            },
+            {
+              "text": "For each anonymous persona that you operate, use unique usernames and passwords that you've never used before anywhere else and even consider your writing style if you want to be extra careful.",
+              "t": 882,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "For each anonymous persona that you operate, use unique usernames and passwords that you've never used before anywhere else and even consider your writing style if you want to be extra careful.",
+            "t": 882,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 4,
+          "label": "Make · End · He",
+          "t0": 960,
+          "t1": 1280,
+          "insights": [
+            {
+              "text": "A former CIA NSA director famously said, \"We kill people based on metadata.\" He meant in counterterrorism, of course, but it highlights that metadata can reveal almost anything about your habits and your relationships without even having to see the message.",
+              "t": 1071,
+              "tsEstimate": true
+            },
+            {
+              "text": "One tiny lapse and it gives investigators enough of a lead to piece things together until the whole thing is unraveled and boom goes the dynamite.",
+              "t": 1161,
+              "tsEstimate": true
+            },
+            {
+              "text": "As one online commenter put it, \"You'll spend years working towards the goal, make plenty of mistakes you might not even realize it, yet so good to the point that the CIA or the NSA could hire you.",
+              "t": 1175,
+              "tsEstimate": true
+            },
+            {
+              "text": "Just doing a few things like VPN or tour or proxy for sensitive browsing, using encrypted communication methods, disabling invasive trackers, stuff like that will put you miles ahead of the average internet user.",
+              "t": 1225,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "As one online commenter put it, \"You'll spend years working towards the goal, make plenty of mistakes you might not even realize it, yet so good to the point that the CIA or the NSA could hire you.",
+            "t": 1175,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 5,
+          "label": "Maybe · Very · Win",
+          "t0": 1280,
+          "t1": 1464,
+          "insights": [
+            {
+              "text": "Companies too track the hell out of us, building profiles from our search queries, purchases, Facebook likes, social media interactions.",
+              "t": 1289,
+              "tsEstimate": true
+            },
+            {
+              "text": "Just maybe don't tell your job interviewer that you spent your weekends trying to be untraceable because you're hiding from the NSA unless you phrase it very carefully.",
+              "t": 1339,
+              "tsEstimate": true
+            },
+            {
+              "text": "The honest answer, effectively untraceable, maybe if you're extremely disciplined, lucky, and you only face moderate adversaries.",
+              "t": 1355,
+              "tsEstimate": true
+            },
+            {
+              "text": "And there's an old saying, the only true secure system is one that is powered off, cast in a block of concrete, and sealed in a leadlined room with armed guards.",
+              "t": 1367,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "And there's an old saying, the only true secure system is one that is powered off, cast in a block of concrete, and sealed in a leadlined room with armed guards.",
+            "t": 1367,
+            "tsEstimate": true
+          }
+        }
+      ],
+      "frameworks": [
+        {
+          "text": "The legal framework often favors law enforcement or intel agencies over personal privacy.",
+          "t": 1272,
+          "located": true,
+          "tsEstimate": true
+        }
+      ],
+      "takeaways": [
+        "Whether you're trying to run a web scraper for whatever reason, to each their own, trying to access geolock stuff without any of the fluff that comes with other services, or you just want to browse stuff anonymously, Fl…",
+        "Fun fact, in leaked rules for the Xkey score program, the NSA literally flags people who just visit privacy websites, like you searched for tour or read about Linux and boom, you're marked as an extremist.",
+        "For each anonymous persona that you operate, use unique usernames and passwords that you've never used before anywhere else and even consider your writing style if you want to be extra careful.",
+        "You post, you browse, you lurk, my favorite, and no one, not your ISP, not Google, not even the NSA's top secret Utah database, can figure out who, what, or where you are.",
+        "You're practically a secret agent now, but you open up a browser and you log into a personal Gmail or Facebook account."
+      ],
+      "quotes": [
+        {
+          "text": "Fun fact, in leaked rules for the Xkey score program, the NSA literally flags people who just visit privacy websites, like you searched for tour or read about Linux and boom, you're marked as an extremist.",
+          "t": 189,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "Running Windows 11 with your named user account while trying to remain untraceable is like if I wore a name tag right now saying my full name.",
+          "t": 377,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "For each anonymous persona that you operate, use unique usernames and passwords that you've never used before anywhere else and even consider your writing style if you want to be extra careful.",
+          "t": 882,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "As one online commenter put it, \"You'll spend years working towards the goal, make plenty of mistakes you might not even realize it, yet so good to the point that the CIA or the NSA could hire you.",
+          "t": 1175,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "And there's an old saying, the only true secure system is one that is powered off, cast in a block of concrete, and sealed in a leadlined room with armed guards.",
+          "t": 1367,
+          "tsEstimate": true,
+          "located": true
+        }
+      ],
+      "questions": [
+        "What does the source teach about like?",
+        "What does the source teach about re?",
+        "What does the source teach about tour?",
+        "What does the source teach about even?",
+        "How does invisible online apply today?"
+      ],
+      "mergedFromMastery": false,
+      "docId": "doc_1787410492245_5jhfep"
+    },
+    {
+      "name": "online_privacy_2026",
+      "agent": "PIKADON",
+      "engine": "extractive-v1",
+      "videoId": null,
+      "url": null,
+      "words": 930,
+      "durationSec": 372,
+      "tsMode": "estimate",
+      "generatedAt": "2026-08-22T14:54:52.294Z",
+      "contentHash": "b023ce5f5244",
+      "title": "Your computer is a worse snitch than your ex. It logs your behavior, your",
+      "thesis": "It logs your behavior, your browsing, your habits, and then quietly hands that data to companies you've never heard of.",
+      "chapters": [
+        {
+          "idx": 1,
+          "label": "Sell · Keep · App",
+          "t0": 0,
+          "t1": 320,
+          "insights": [
+            {
+              "text": "It logs your behavior, your browsing, your habits, and then quietly hands that data to companies you've never heard of.",
+              "t": 4,
+              "tsEstimate": true
+            },
+            {
+              "text": "I typed ipconfig/displaydns last week and my computer vomited every website I visited Amazon, YouTube, that weird 3:00 a.m.",
+              "t": 15,
+              "tsEstimate": true
+            },
+            {
+              "text": "And I spent 3 months down this rabbit hole after my smart TV was recording my conversations and sending them to advertisers.",
+              "t": 52,
+              "tsEstimate": true
+            },
+            {
+              "text": "Every Chromium browser, Chrome, Edge, Brave, Opera has to follow Google's rules.",
+              "t": 211,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "It logs your behavior, your browsing, your habits, and then quietly hands that data to companies you've never heard of.",
+            "t": 4,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 2,
+          "label": "Step · Hacking · Osent",
+          "t0": 320,
+          "t1": 372,
+          "insights": [
+            {
+              "text": "If you like the way I break this stuff down, then check out Cyberflows Academy, my private community.",
+              "t": 324,
+              "tsEstimate": true
+            },
+            {
+              "text": "Inside you get full step-by-step courses on ethical hacking, bug bounty, web hacking, osent, Python, C++, and reverse engineering, plus a private Discord where you can ask me anything and learn alongside people already getting insane payouts.",
+              "t": 331,
+              "tsEstimate": true
+            },
+            {
+              "text": "You also get all my cyber docs, the cheat sheets, workflows, recon templates, osent checklists, exploit notes, and practical challengebased labs that actually force you to apply the skills.",
+              "t": 346,
+              "tsEstimate": true
+            },
+            {
+              "text": "If you want all that, courses, labs, playbooks, everything, it's in the first link in the description.",
+              "t": 364,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "You also get all my cyber docs, the cheat sheets, workflows, recon templates, osent checklists, exploit notes, and practical challengebased labs that actually force you to apply the skills.",
+            "t": 346,
+            "tsEstimate": true
+          }
+        }
+      ],
+      "frameworks": [],
+      "takeaways": [
+        "It logs your behavior, your browsing, your habits, and then quietly hands that data to companies you've never heard of.",
+        "Every Chromium browser, Chrome, Edge, Brave, Opera has to follow Google's rules."
+      ],
+      "quotes": [
+        {
+          "text": "It logs your behavior, your browsing, your habits, and then quietly hands that data to companies you've never heard of.",
+          "t": 4,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "You also get all my cyber docs, the cheat sheets, workflows, recon templates, osent checklists, exploit notes, and practical challengebased labs that actually force you to apply the skills.",
+          "t": 346,
+          "tsEstimate": true,
+          "located": true
+        }
+      ],
+      "questions": [
+        "What does the source teach about every?",
+        "What does the source teach about re?",
+        "What does the source teach about free?",
+        "What does the source teach about isp?",
+        "How does online privacy 2026 apply today?"
+      ],
+      "mergedFromMastery": false,
+      "docId": "doc_1787410492321_pc1mh6"
+    },
+    {
+      "name": "selfhost_security",
+      "agent": "PIKADON",
+      "engine": "extractive-v1",
+      "videoId": null,
+      "url": null,
+      "words": 3415,
+      "durationSec": 1366,
+      "tsMode": "estimate",
+      "generatedAt": "2026-08-22T14:54:52.389Z",
+      "contentHash": "126975a9f32e",
+      "title": "when most people think about self-hosting services in their home lab they often focus",
+      "thesis": "some random person on the internet giving you advice exposing your services through a self-hosted vpn is probably the next best way of exposing your services without doing it publicly this will",
+      "chapters": [
+        {
+          "idx": 1,
+          "label": "Best · Hardware · Think",
+          "t0": 0,
+          "t1": 320,
+          "insights": [
+            {
+              "text": "but it's also important to know that security starts at the foundation of your home lab take for instance this diagram this most likely makes up most things in your home lab",
+              "t": 20,
+              "tsEstimate": true
+            },
+            {
+              "text": "and tell them techno tim sent you they'll have no idea who you're talking about so what's the best way of protecting yourself while self-hosting don't just don't do it seriously you",
+              "t": 160,
+              "tsEstimate": true
+            },
+            {
+              "text": "some random person on the internet giving you advice exposing your services through a self-hosted vpn is probably the next best way of exposing your services without doing it publicly this will",
+              "t": 198,
+              "tsEstimate": true
+            },
+            {
+              "text": "but for those who want to expose some services directly from their home this is where the fun begins and again most people think of the last mile when self-hosting services it's",
+              "t": 279,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "some random person on the internet giving you advice exposing your services through a self-hosted vpn is probably the next best way of exposing your services without doing it publicly this will",
+            "t": 198,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 2,
+          "label": "Less · Containers · Pin",
+          "t0": 320,
+          "t1": 640,
+          "insights": [
+            {
+              "text": "here it really depends on how you want to manage your infrastructure the key takeaway here is to make sure that your hypervisor is actively maintained up to date",
+              "t": 360,
+              "tsEstimate": true
+            },
+            {
+              "text": "and after you've chosen your container you'll want to check to see if they support a minimal image one that's built on something like alpine the reason you want to do this",
+              "t": 489,
+              "tsEstimate": true
+            },
+            {
+              "text": "is for a couple of reasons first of all you get a smaller container next this container now has less attack surface containers with less dependencies means less to worry about",
+              "t": 502,
+              "tsEstimate": true
+            },
+            {
+              "text": "to a less specific version like 1-alpine or even 1.21-alpine and then if all else fails you can pin the latest if you really wanted a high level a specificity you could",
+              "t": 579,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "here it really depends on how you want to manage your infrastructure the key takeaway here is to make sure that your hypervisor is actively maintained up to date",
+            "t": 360,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 3,
+          "label": "Port · Ip · Forward",
+          "t0": 640,
+          "t1": 960,
+          "insights": [
+            {
+              "text": "caching tls encryption or certificates and i think most importantly protect your site from attacks cloudflare is able to detect and block malicious attacks if you use them for dns",
+              "t": 757,
+              "tsEstimate": true
+            },
+            {
+              "text": "and they never made it down to my reverse proxy you could see threats by country by region and the type of crawlers or bots i feel like setting up cloudflare is",
+              "t": 845,
+              "tsEstimate": true
+            },
+            {
+              "text": "so it looks like this clownflare publishes their list of ip ranges this is super helpful because we can build rules based on these ipv ranges see where i'm going",
+              "t": 892,
+              "tsEstimate": true
+            },
+            {
+              "text": "and it works just the same probably a lot easier on p of sense but if we look at one of these rules what we're saying that hey if the source is",
+              "t": 923,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "and they never made it down to my reverse proxy you could see threats by country by region and the type of crawlers or bots i feel like setting up cloudflare is",
+            "t": 845,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 4,
+          "label": "Authentication · Vpn · Anything",
+          "t0": 960,
+          "t1": 1280,
+          "insights": [
+            {
+              "text": "now i've never really found these to be too helpful because most of the time bad actors are just going to use a vpn in your local country",
+              "t": 979,
+              "tsEstimate": true
+            },
+            {
+              "text": "and come in that way but if you do want to block countries it's here in firewall rules but while we're talking about networking in firewalls we should also talk about ids",
+              "t": 990,
+              "tsEstimate": true
+            },
+            {
+              "text": "now have a little more confidence in self-hosting some things in your home lab and remember you don't have to do any of this if you feel uncomfortable or you're not ready",
+              "t": 1231,
+              "tsEstimate": true
+            },
+            {
+              "text": "but your vpn did i miss anything in my guide let me know in the comments section below and remember if you found anything in this video helpful don't forget to like",
+              "t": 1268,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "but your vpn did i miss anything in my guide let me know in the comments section below and remember if you found anything in this video helpful don't forget to like",
+            "t": 1268,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 5,
+          "label": "Netherlands · Work · Thank",
+          "t0": 1280,
+          "t1": 1366,
+          "insights": [
+            {
+              "text": "and subscribe thanks for watching first name here from the netherlands all right thank you thank you so much funny i j i i won't go into there",
+              "t": 1281,
+              "tsEstimate": true
+            },
+            {
+              "text": "but people at work joke around because they're like you must be big in the netherlands and i was like actually a fair portion of my traffic on youtube comes from the",
+              "t": 1292,
+              "tsEstimate": true
+            },
+            {
+              "text": "then later on that you know they were teasing me at work they're like you must be huge in the netherlands because that guy recognized you and i didn't even",
+              "t": 1328,
+              "tsEstimate": true
+            },
+            {
+              "text": "but anyways long story short someone from from work when i was on a call recognized me i was like oh that's that's pretty awesome anyways uh thank you",
+              "t": 1350,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "but anyways long story short someone from from work when i was on a call recognized me i was like oh that's that's pretty awesome anyways uh thank you",
+            "t": 1350,
+            "tsEstimate": true
+          }
+        }
+      ],
+      "frameworks": [],
+      "takeaways": [
+        "but your vpn did i miss anything in my guide let me know in the comments section below and remember if you found anything in this video helpful don't forget to like",
+        "some random person on the internet giving you advice exposing your services through a self-hosted vpn is probably the next best way of exposing your services without doing it publicly this will",
+        "and they never made it down to my reverse proxy you could see threats by country by region and the type of crawlers or bots i feel like setting up cloudflare is",
+        "and tell them techno tim sent you they'll have no idea who you're talking about so what's the best way of protecting yourself while self-hosting don't just don't do it seriously you",
+        "caching tls encryption or certificates and i think most importantly protect your site from attacks cloudflare is able to detect and block malicious attacks if you use them for dns"
+      ],
+      "quotes": [
+        {
+          "text": "some random person on the internet giving you advice exposing your services through a self-hosted vpn is probably the next best way of exposing your services without doing it publicly this will",
+          "t": 198,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "here it really depends on how you want to manage your infrastructure the key takeaway here is to make sure that your hypervisor is actively maintained up to date",
+          "t": 360,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "and they never made it down to my reverse proxy you could see threats by country by region and the type of crawlers or bots i feel like setting up cloudflare is",
+          "t": 845,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "but your vpn did i miss anything in my guide let me know in the comments section below and remember if you found anything in this video helpful don't forget to like",
+          "t": 1268,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "but anyways long story short someone from from work when i was on a call recognized me i was like oh that's that's pretty awesome anyways uh thank you",
+          "t": 1350,
+          "tsEstimate": true,
+          "located": true
+        }
+      ],
+      "questions": [
+        "What does the source teach about ll?",
+        "What does the source teach about re?",
+        "What does the source teach about like?",
+        "What does the source teach about want?",
+        "How does selfhost security apply today?"
+      ],
+      "mergedFromMastery": false,
+      "docId": "doc_1787410492416_otdl3o"
+    },
+    {
+      "name": "sun_tzu_art_of_war",
+      "agent": "PIKADON",
+      "engine": "extractive-v1",
+      "videoId": null,
+      "url": null,
+      "words": 10522,
+      "durationSec": 4209,
+      "tsMode": "estimate",
+      "generatedAt": "2026-08-22T14:54:52.494Z",
+      "contentHash": "848b43c022df",
+      "title": "Sun Tzu and The Art of War Chapter 1, laying plans. Sun Tzu said,",
+      "thesis": "With this loss of substance and exhaustion of strength, the homes of the people will be stripped bare, and 3/10 of their income will be dissipated, while government expenses for broken chariots, worn out horses, breastplates and helmets, bows and arrows, spears and shields, protective mantles, draft oxen, and heavy wa…",
+      "chapters": [
+        {
+          "idx": 1,
+          "label": "Thousand · Chariots · People",
+          "t0": 0,
+          "t1": 421,
+          "insights": [
+            {
+              "text": "The moral law causes the people to be in complete accord with their ruler, so that they will follow him regardless of their lives, undismayed by any danger.",
+              "t": 40,
+              "tsEstimate": true
+            },
+            {
+              "text": "While heeding the profit of my counsel, avail yourselves also of any helpful circumstances over and beyond the ordinary rules.",
+              "t": 154,
+              "tsEstimate": true
+            },
+            {
+              "text": "Sun Tzu said, \"In the operations of war, where there are in the field a thousand swift chariots, as many heavy chariots, and a hundred thousand male-clad soldiers, with provisions enough to carry them a thousand li, the expenditure at home and at the front, i…",
+              "t": 250,
+              "tsEstimate": true
+            },
+            {
+              "text": "With this loss of substance and exhaustion of strength, the homes of the people will be stripped bare, and 3/10 of their income will be dissipated, while government expenses for broken chariots, worn out horses, breastplates and helmets, bows and arrows, spea…",
+              "t": 389,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "While heeding the profit of my counsel, avail yourselves also of any helpful circumstances over and beyond the ordinary rules.",
+            "t": 154,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 2,
+          "label": "Defeating · Win · Excellence",
+          "t0": 421,
+          "t1": 842,
+          "insights": [
+            {
+              "text": "Thus, it may be known that the leader of armies is the arbiter of the people's fate, the man on whom it depends whether the nation shall be in peace or in peril.",
+              "t": 470,
+              "tsEstimate": true
+            },
+            {
+              "text": "Sun Tzu said, \"The good fighters of old first put themselves beyond the possibility of defeat, and then waited for an opportunity of defeating the enemy.",
+              "t": 751,
+              "tsEstimate": true
+            },
+            {
+              "text": "The general who is skilled in defense hides in the most secret recesses of the earth.",
+              "t": 795,
+              "tsEstimate": true
+            },
+            {
+              "text": "Neither is it the acme of excellence if you fight and conquer and the whole empire says, \"Well done.\" To lift an autumn hair is no sign of great strength.",
+              "t": 822,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "Neither is it the acme of excellence if you fight and conquer and the whole empire says, \"Well done.\" To lift an autumn hair is no sign of great strength.",
+            "t": 822,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 3,
+          "label": "Energy · Yet · Indirect",
+          "t0": 842,
+          "t1": 1263,
+          "insights": [
+            {
+              "text": "The onrush of a conquering force is like the bursting of pent-up waters into a chasm a thousand fathoms deep.",
+              "t": 927,
+              "tsEstimate": true
+            },
+            {
+              "text": "Indirect tactics efficiently applied are inexhaustible as heaven and earth, unending as the flow of rivers and streams, like the sun and moon, they end but to begin anew, like the four seasons, they pass away to return once more.",
+              "t": 989,
+              "tsEstimate": true
+            },
+            {
+              "text": "The quality of decision is like the well-timed swoop of a falcon which enables it to strike and destroy its victim.",
+              "t": 1067,
+              "tsEstimate": true
+            },
+            {
+              "text": "Thus the energy developed by good fighting men is as the momentum of a round stone rolled down a mountain thousands of feet in height.",
+              "t": 1180,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "Indirect tactics efficiently applied are inexhaustible as heaven and earth, unending as the flow of rivers and streams, like the sun and moon, they end but to begin anew, like the four seasons, they pass away to return…",
+            "t": 989,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 4,
+          "label": "Water · Tactics · Though",
+          "t0": 1264,
+          "t1": 1684,
+          "insights": [
+            {
+              "text": "The five elements, water, fire, wood, metal, earth, are not always equally predominant.",
+              "t": 1587,
+              "tsEstimate": true
+            },
+            {
+              "text": "Having collected an army and concentrated his forces, he must blend and harmonize the different elements thereof before pitching his camp.",
+              "t": 1608,
+              "tsEstimate": true
+            },
+            {
+              "text": "Thus, to take a long and circuitous route after enticing the enemy out of the way, and those starting after him to contrive to reach the goal before him, shows knowledge of the artifice of deviation.",
+              "t": 1628,
+              "tsEstimate": true
+            },
+            {
+              "text": "Thus, if you order your men to roll up their buff coats and make forced marches without halting day or night, covering double the usual distance at a stretch, doing a hundred li in order to rest an advantage, the leaders of all your three divisions will fall…",
+              "t": 1665,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "The five elements, water, fire, wood, metal, earth, are not always equally predominant.",
+            "t": 1587,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 5,
+          "label": "March · Banners · Leader",
+          "t0": 1685,
+          "t1": 2106,
+          "insights": [
+            {
+              "text": "The stronger men will be in front, the jaded ones will fall behind, and on this plan only 1/10 of your army will reach its destination.",
+              "t": 1687,
+              "tsEstimate": true
+            },
+            {
+              "text": "If you march 50 li in order to outmaneuver the enemy, you will lose the leader of your first division, and only half your force will reach the goal.",
+              "t": 1697,
+              "tsEstimate": true
+            },
+            {
+              "text": "We're not fit to lead an army on the march unless we are familiar with the face of the country, its mountains and forests, its pitfalls and precipices, its marshes and swamps.",
+              "t": 1731,
+              "tsEstimate": true
+            },
+            {
+              "text": "If, on the other hand, in the midst of difficulties, we are always ready to seize an advantage, we may extricate ourselves from misfortune.",
+              "t": 2038,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "If, on the other hand, in the midst of difficulties, we are always ready to seize an advantage, we may extricate ourselves from misfortune.",
+            "t": 2038,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 6,
+          "label": "Sign · Places · River",
+          "t0": 2106,
+          "t1": 2527,
+          "insights": [
+            {
+              "text": "Country in which there are precipitous cliffs with torrents running between, deep natural hollows, confined places, tangled thickets, quagmires and crevices should be left with all possible speed and not approached.",
+              "t": 2260,
+              "tsEstimate": true
+            },
+            {
+              "text": "If in the neighborhood of your camp, there should be any heady country, ponds surrounded by aquatic grass, hollow basins filled with reeds or woods with thick undergrowth, they must be carefully routed out and searched.",
+              "t": 2284,
+              "tsEstimate": true
+            },
+            {
+              "text": "When an army feeds its horses with grain and kills its cattle for food, and when the men do not hang their cooking pots over the campfires, showing that they will not return to their tents, you may know that they are determined to fight to the death.",
+              "t": 2455,
+              "tsEstimate": true
+            },
+            {
+              "text": "If the enemy's troops march up angrily and remain facing ours for a long time without either joining battle or taking themselves off again, the situation is one that demands great vigilance and circumspection.",
+              "t": 2508,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "If in the neighborhood of your camp, there should be any heady country, ponds surrounded by aquatic grass, hollow basins filled with reeds or woods with thick undergrowth, they must be carefully routed out and searched.",
+            "t": 2284,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 7,
+          "label": "Result · Six · Weak",
+          "t0": 2527,
+          "t1": 2948,
+          "insights": [
+            {
+              "text": "When the general is weak and without authority, when his orders are not clear and distinct, when there are no fixed duties assigned to officers and men, and the ranks are formed in a slovenly haphazard manner, the result is utter disorganization.",
+              "t": 2792,
+              "tsEstimate": true
+            },
+            {
+              "text": "When a general, unable to estimate the enemy's strength, allows an inferior force to engage a larger one, or hurls a weak detachment against a powerful one, and neglects to place picked soldiers in the front rank, the result must be rout.",
+              "t": 2809,
+              "tsEstimate": true
+            },
+            {
+              "text": "The natural formation of the country is the soldier's best ally, but the power of estimating the adversary, of controlling the forces of victory, and of shrewdly calculating difficulties, dangers, and distances constitutes the test of a great general.",
+              "t": 2834,
+              "tsEstimate": true
+            },
+            {
+              "text": "If, however, you are indulgent but unable to make your authority felt, kind-hearted but unable to enforce your commands, and incapable, moreover, of quelling disorder, then your soldiers must be likened to spoiled children.",
+              "t": 2901,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "If, however, you are indulgent but unable to make your authority felt, kind-hearted but unable to enforce your commands, and incapable, moreover, of quelling disorder, then your soldiers must be likened to spoiled child…",
+            "t": 2901,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 8,
+          "label": "Skillful · Were · Officers",
+          "t0": 2948,
+          "t1": 3369,
+          "insights": [
+            {
+              "text": "Ground which forms the key to three contiguous states, so that he who occupies it first has most of the empire at his command, is a ground of intersecting highways.",
+              "t": 3020,
+              "tsEstimate": true
+            },
+            {
+              "text": "Ground which is reached through narrow gorges, and from which we can only retire by tortuous paths, so that a small number of the enemy would suffice to crush a large body of our men, this is hemmed-in ground.",
+              "t": 3049,
+              "tsEstimate": true
+            },
+            {
+              "text": "Those who were called skillful leaders of old knew how to drive a wedge between the enemy's front and rear to prevent cooperation between his large and small divisions, to hinder the good troops from rescuing the bad, the officers from rallying their men.",
+              "t": 3096,
+              "tsEstimate": true
+            },
+            {
+              "text": "If asked how to cope with a great host of the enemy in orderly array and on the point of marching to the attack, I should say, \"Begin by seizing something which your opponent holds dear.",
+              "t": 3126,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "Ground which forms the key to three contiguous states, so that he who occupies it first has most of the empire at his command, is a ground of intersecting highways.",
+            "t": 3020,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 9,
+          "label": "Fire · Until · Regard",
+          "t0": 3370,
+          "t1": 3790,
+          "insights": [
+            {
+              "text": "The different measures suited to the nine varieties of ground, the expediency of aggressive or defensive tactics, and the fundamental laws of human nature, these are things that must most certainly be studied.",
+              "t": 3422,
+              "tsEstimate": true
+            },
+            {
+              "text": "For it is the soldier's disposition to offer an obstinate resistance when surrounded, to fight hard when he cannot help himself, and to obey promptly when he has fallen into danger.",
+              "t": 3524,
+              "tsEstimate": true
+            },
+            {
+              "text": "Bestow rewards without regard to rule, issue orders without regard to previous arrangements, and you will be able to handle a whole army as though you had to do it with but a single man.",
+              "t": 3601,
+              "tsEstimate": true
+            },
+            {
+              "text": "Walk in the path defined by rule, and accommodate yourself to the enemy until you can fight a decisive battle.",
+              "t": 3690,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "Bestow rewards without regard to rule, issue orders without regard to previous arrangements, and you will be able to handle a whole army as though you had to do it with but a single man.",
+            "t": 3601,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 10,
+          "label": "Spy · Ruler · Secret",
+          "t0": 3791,
+          "t1": 4208,
+          "insights": [
+            {
+              "text": "Sun Tzu said, \"Raising a host of 100,000 men and marching them great distances entails heavy loss on the people and a drain on the resources of the state.",
+              "t": 3924,
+              "tsEstimate": true
+            },
+            {
+              "text": "This being so, to remain in ignorance of the enemy's condition simply because one grudges the outlay of 100 oz of silver in honors and emoluments is the height of inhumanity.",
+              "t": 3958,
+              "tsEstimate": true
+            },
+            {
+              "text": "If a secret piece of news is divulged by a spy before the time is ripe, he must be put to death together with the man to whom the secret was told.",
+              "t": 4088,
+              "tsEstimate": true
+            },
+            {
+              "text": "Whether the object be to crush an army, to storm a city, or to assassinate an individual, it is always necessary to begin by finding out the names of the attendants, the aides-de-camp, and doorkeepers, and sentries of the general in command.",
+              "t": 4100,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "If a secret piece of news is divulged by a spy before the time is ripe, he must be put to death together with the man to whom the secret was told.",
+            "t": 4088,
+            "tsEstimate": true
+          }
+        }
+      ],
+      "frameworks": [
+        {
+          "text": "While heeding the profit of my counsel, avail yourselves also of any helpful circumstances over and beyond the ordinary rules.",
+          "t": 154,
+          "located": true,
+          "tsEstimate": true
+        },
+        {
+          "text": "Hence, it is only the enlightened ruler and the wise general who will use the highest intelligence of the army for purposes of spying, and thereby they achieve great results.",
+          "t": 4190,
+          "located": true,
+          "tsEstimate": true
+        },
+        {
+          "text": "Hence the saying, \"The enlightened ruler lays his plans well, the good general cultivates his resources.\" Move not until you see an advantage.",
+          "t": 3863,
+          "located": true,
+          "tsEstimate": true
+        },
+        {
+          "text": "Hence the enlightened ruler is heedful, and the good general full of caution.",
+          "t": 3911,
+          "located": true,
+          "tsEstimate": true
+        },
+        {
+          "text": "By employing the officers of his army without discrimination, through ignorance of the military principle of adaption to circumstances.",
+          "t": 672,
+          "located": true,
+          "tsEstimate": true
+        },
+        {
+          "text": "When invading hostile territory, the general principle is that penetrating deeply brings cohesion.",
+          "t": 3435,
+          "located": true,
+          "tsEstimate": true
+        }
+      ],
+      "takeaways": [
+        "Whether the object be to crush an army, to storm a city, or to assassinate an individual, it is always necessary to begin by finding out the names of the attendants, the aides-de-camp, and doorkeepers, and sentries of t…",
+        "Bestow rewards without regard to rule, issue orders without regard to previous arrangements, and you will be able to handle a whole army as though you had to do it with but a single man.",
+        "If a secret piece of news is divulged by a spy before the time is ripe, he must be put to death together with the man to whom the secret was told.",
+        "While heeding the profit of my counsel, avail yourselves also of any helpful circumstances over and beyond the ordinary rules.",
+        "The moral law causes the people to be in complete accord with their ruler, so that they will follow him regardless of their lives, undismayed by any danger."
+      ],
+      "quotes": [
+        {
+          "text": "While heeding the profit of my counsel, avail yourselves also of any helpful circumstances over and beyond the ordinary rules.",
+          "t": 154,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "Neither is it the acme of excellence if you fight and conquer and the whole empire says, \"Well done.\" To lift an autumn hair is no sign of great strength.",
+          "t": 822,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "Indirect tactics efficiently applied are inexhaustible as heaven and earth, unending as the flow of rivers and streams, like the sun and moon, they end but to begin anew, like the four seasons, they pass away to return…",
+          "t": 989,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "The five elements, water, fire, wood, metal, earth, are not always equally predominant.",
+          "t": 1587,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "If, on the other hand, in the midst of difficulties, we are always ready to seize an advantage, we may extricate ourselves from misfortune.",
+          "t": 2038,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "If in the neighborhood of your camp, there should be any heady country, ponds surrounded by aquatic grass, hollow basins filled with reeds or woods with thick undergrowth, they must be carefully routed out and searched.",
+          "t": 2284,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "If, however, you are indulgent but unable to make your authority felt, kind-hearted but unable to enforce your commands, and incapable, moreover, of quelling disorder, then your soldiers must be likened to spoiled child…",
+          "t": 2901,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "Ground which forms the key to three contiguous states, so that he who occupies it first has most of the empire at his command, is a ground of intersecting highways.",
+          "t": 3020,
+          "tsEstimate": true,
+          "located": true
+        }
+      ],
+      "questions": [
+        "What does the source teach about enemy?",
+        "What does the source teach about his?",
+        "What does the source teach about he?",
+        "What does the source teach about army?",
+        "How does sun tzu art of war apply today?"
+      ],
+      "mergedFromMastery": false,
+      "docId": "doc_1787410492520_78mrm7"
+    },
+    {
+      "name": "DIGEST_pikadon_pentagi_doctrine",
+      "agent": "PIKADON",
+      "engine": "doctrine-v1",
+      "videoId": null,
+      "url": null,
+      "words": 620,
+      "durationSec": 0,
+      "tsMode": "estimate",
+      "generatedAt": "2026-10-13T02:45:36.816Z",
+      "contentHash": "pikadon-pentagi-v1",
+      "title": "PIKADON PentAGI doctrine: swarm offense + hard defense",
+      "thesis": "PentAGI (vxcontrol/pentagi) is an agent swarm for authorized pentesting: primary_agent orchestrates, generator/refiner plan, pentester/coder/searcher execute in Docker sandboxes with pgvector memory. The same architecture tells defense exactly what to block: privileged containers, unbounded tool calls, unmasked secrets, per-tenant leaks.",
+      "chapters": [
+        {
+          "idx": 1,
+          "label": "Swarm offense chain",
+          "t0": 0,
+          "t1": 60,
+          "insights": [
+            "primary_agent decomposes flows; generator/refiner re-plan after every subtask",
+            "terminal+file tools run in per-flow Docker; web_search mode=exploit finds PoCs",
+            "SearchGuide memory first; store only novel anonymized English guides",
+            "16KB result caps, 1KB args, barrier-tool close; scope file required"
+          ]
+        },
+        {
+          "idx": 2,
+          "label": "Hard defense blocks",
+          "t0": 60,
+          "t1": 120,
+          "insights": [
+            "deny privileged, SYS_ADMIN/SYS_MODULE/NET_ADMIN, host net, sock mounts",
+            "executor bounds 16KB/1KB/3h cap/10s fail-closed writes",
+            "PrivilegesRequired per route + login throttle; 8-72B passwords",
+            "GraphQL introspection is public; mask secrets; tenant-isolated memory"
+          ]
+        },
+        {
+          "idx": 3,
+          "label": "Act as one",
+          "t0": 120,
+          "t1": 180,
+          "insights": [
+            "SHADDAI scopes, ORACLE searches, NEXUS isolates, PIKADON gates/vetoes",
+            "ZEROX caps spend, TURTLE sanitizes UI, QUILL two-channel logs",
+            "defense always on with IOC alerts; monthly swarm drill"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "text": "No scope file = no offensive run. PIKADON holds the veto.",
+          "t0": 0
+        }
+      ]
+    }
+  ]
+}

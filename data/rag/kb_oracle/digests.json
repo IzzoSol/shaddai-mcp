@@ -1,0 +1,2908 @@
+{
+  "agent": "ORACLE",
+  "generatedAt": "2026-08-28T19:53:03.747Z",
+  "digests": [
+    {
+      "name": "bomar_kemetic_system",
+      "agent": "ORACLE",
+      "engine": "extractive-v1+llm",
+      "videoId": null,
+      "url": null,
+      "words": 2032,
+      "durationSec": 813,
+      "tsMode": "estimate",
+      "generatedAt": "2026-08-22T14:54:29.504Z",
+      "contentHash": "dd4d516cce37",
+      "title": "Ancient Kemet Spirituality and the Divine Human",
+      "thesis": "The source asserts that ancient Kemet (Egyptian) spiritual teachings, which have been deliberately concealed, reveal that humanity is fundamentally divine. By understanding the Kemet system's three levels of being—sahu, ebb, and ba—and its emphasis on consciousness preceding matter, individuals can align with universal laws and attain true spiritual power.",
+      "chapters": [
+        {
+          "idx": 1,
+          "label": "Suppressed Ancient Knowledge",
+          "t0": 0,
+          "t1": 320,
+          "insights": [
+            {
+              "text": "the fact it was necessary i would say to hide to hide that information in order to give us a pure dose of indoctrination per se without us being able to",
+              "t": 26,
+              "tsEstimate": true
+            },
+            {
+              "text": "so the most important part the most important part of the whole tree is amen which is like the root okay we hear people ending prayers i'm in i'm in okay",
+              "t": 98,
+              "tsEstimate": true
+            },
+            {
+              "text": "and speculating about hmm you know all these things weren't always here you know um there had to be a point where they started you know i mean there had to be",
+              "t": 157,
+              "tsEstimate": true
+            },
+            {
+              "text": "intelligence beforehand to set that in place okay all right consciousness is not composed of energy nor matter this is the part that is always that's challenging to the western western system",
+              "t": 195,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "intelligence beforehand to set that in place okay all right consciousness is not composed of energy nor matter this is the part that is always that's challenging to the western western system",
+            "t": 195,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 2,
+          "label": "Kemet Levels of Being",
+          "t0": 320,
+          "t1": 640,
+          "insights": [
+            {
+              "text": "here jose uh you'll see it there he's passing around to hootie sec hurt i'm in okay all right this is the highest level of spiritual development possible to a person to",
+              "t": 366,
+              "tsEstimate": true
+            },
+            {
+              "text": "a symbol uh to measure the weight of the heart you know if one was living free from the control of the animal spirit rage doubt fear lust anger greed you know",
+              "t": 436,
+              "tsEstimate": true
+            },
+            {
+              "text": "or two things you're moving on reasoning or you're moving on just sensuality and impulse and nothing the dark principle or i want to say dar let's say blind principle okay all",
+              "t": 474,
+              "tsEstimate": true
+            },
+            {
+              "text": "unless you have fire the system here that you're seeing niter is the name given to the supreme being nexuru represents the powers of nater the energies that come that are working",
+              "t": 558,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "or two things you're moving on reasoning or you're moving on just sensuality and impulse and nothing the dark principle or i want to say dar let's say blind principle okay all",
+            "t": 474,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 3,
+          "label": "Path to Divine Power",
+          "t0": 640,
+          "t1": 812,
+          "insights": [
+            {
+              "text": "so the one god is worshipping knowledge all the various principles and the way that you know without guilt like the whole guilt thing that's split over like you're worshiping something outside",
+              "t": 643,
+              "tsEstimate": true
+            },
+            {
+              "text": "of yourself in that whole rigmarole okay truth matter is that all right so you know if people are unable to attain the higher levels of consciousness or awareness it's",
+              "t": 656,
+              "tsEstimate": true
+            },
+            {
+              "text": "opposition that means that you know the universe supports your movements you know what i mean they're free of off that is spiritual power not oh i can walk through a wall",
+              "t": 715,
+              "tsEstimate": true
+            },
+            {
+              "text": "and i'm gonna show you how this just doesn't just relate with dometic philosophy this is like all through various cultures okay uh the term for god is muntu okay",
+              "t": 776,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "so the one god is worshipping knowledge all the various principles and the way that you know without guilt like the whole guilt thing that's split over like you're worshiping something outside",
+            "t": 643,
+            "tsEstimate": true
+          }
+        }
+      ],
+      "frameworks": [
+        {
+          "name": "Three-Level Kemet Spiritual Framework",
+          "summary": "A model describing three hierarchical states of being—sahu (the formless, highest spirit), ebb (law, order, and truth), and ba (the manifest, physical self). It maps spiritual development onto planetary and bodily faculties, guiding practitioners toward the realization of their divine nature."
+        }
+      ],
+      "takeaways": [
+        "Recognize that modern religious narratives often omit the Kemet origins of spiritual concepts, prompting a deeper personal investigation.",
+        "Understand the three Kemet levels—sahu (highest spirit), ebb (law and order), ba (manifestation)—as a roadmap for personal development.",
+        "Accept that consciousness exists prior to energy and matter, and that aligning with this principle unlocks genuine spiritual power.",
+        "Practice living in accordance with divine law rather than impulsive animal instincts to experience the universe’s support in your actions.",
+        "Use the Kemet framework as a lens to reinterpret cultural symbols (e.g., feather of truth, planetary correspondences) as expressions of inner faculties."
+      ],
+      "quotes": [
+        {
+          "text": "intelligence beforehand to set that in place okay all right consciousness is not composed of energy nor matter this is the part that is always that's challenging to the western western system",
+          "t": 195,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "or two things you're moving on reasoning or you're moving on just sensuality and impulse and nothing the dark principle or i want to say dar let's say blind principle okay all",
+          "t": 474,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "so the one god is worshipping knowledge all the various principles and the way that you know without guilt like the whole guilt thing that's split over like you're worshiping something outside",
+          "t": 643,
+          "tsEstimate": true,
+          "located": true
+        }
+      ],
+      "questions": [
+        "What does the source teach about uh?",
+        "What does the source teach about okay?",
+        "What does the source teach about know?",
+        "What does the source teach about um?",
+        "How does bomar kemetic system apply today?"
+      ],
+      "mergedFromMastery": false,
+      "docId": "doc_1787410469599_73orla",
+      "topics": [
+        "spirituality",
+        "consciousness",
+        "psychology",
+        "mindset",
+        "people"
+      ],
+      "synthesizedAt": "2026-08-28T19:47:35.167Z"
+    },
+    {
+      "name": "bomar_occult_hidden_knowledge",
+      "agent": "ORACLE",
+      "engine": "extractive-v1+llm",
+      "videoId": null,
+      "url": null,
+      "words": 8295,
+      "durationSec": 3318,
+      "tsMode": "estimate",
+      "generatedAt": "2026-08-22T14:54:29.778Z",
+      "contentHash": "b156cbcbbc76",
+      "title": "Understanding the Occult and Cult Mechanics in World of Darkness",
+      "thesis": "The occult in World of Darkness is a broad, flexible mechanic that varies across game lines and serves as a narrative tool for ritual knowledge, requiring careful, respectful integration of real‑world traditions. Proper use of occult traits can enrich storytelling, but it demands research and cultural sensitivity to avoid appropriation.",
+      "chapters": [
+        {
+          "idx": 1,
+          "label": "Host intro and guest background",
+          "t0": 0,
+          "t1": 332,
+          "insights": [
+            {
+              "text": "well I am a long time world of Darkness Storyteller and player I've been playing in these games since I started LARPing when I was 15",
+              "t": 23,
+              "tsEstimate": true
+            },
+            {
+              "text": "and 20 plus years ago you can do the math uh or 20 plus years on I am still running lots of world of Darkness games I am an onyx path freelancer",
+              "t": 33,
+              "tsEstimate": true
+            },
+            {
+              "text": "and muster the creative resources to run a made session once every four weeks for four hours and I am crying on the inside for my inability to keep up with that",
+              "t": 70,
+              "tsEstimate": true
+            },
+            {
+              "text": "Mythic thread that there is this body of knowledge that believes that there are certain rules of the universe that through ritual and practice can be unlocked",
+              "t": 296,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "Mythic thread that there is this body of knowledge that believes that there are certain rules of the universe that through ritual and practice can be unlocked",
+            "t": 296,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 2,
+          "label": "Defining occult and cult in WoD",
+          "t0": 332,
+          "t1": 664,
+          "insights": [
+            {
+              "text": "and thoughts into Mark Ryan Hagen and other people's heads but in my projection of what their thinking was they viewed the occult exactly the way you described it as a set",
+              "t": 352,
+              "tsEstimate": true
+            },
+            {
+              "text": "and those links to the yazidi practices of people that Crowley drug a lot of his elements from those things in a particularly early 90s context where a lot of what the",
+              "t": 378,
+              "tsEstimate": true
+            },
+            {
+              "text": "yeah I would say definitely can I drill down into something you said there that I think is really essential drill the use of secret",
+              "t": 601,
+              "tsEstimate": true
+            },
+            {
+              "text": "and mystery is really important in a a big O usage of a cult in that occult means to hide things to keep some elements of things hidden",
+              "t": 611,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "and those links to the yazidi practices of people that Crowley drug a lot of his elements from those things in a particularly early 90s context where a lot of what the",
+            "t": 378,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 3,
+          "label": "Occult versus magical practice",
+          "t0": 664,
+          "t1": 996,
+          "insights": [
+            {
+              "text": "member of the House of Hermes he saw the Advent of the Paradox phenomenon coming says to himself and a bunch of his friends yo Gore tricks yo merlita how can we",
+              "t": 758,
+              "tsEstimate": true
+            },
+            {
+              "text": "if we didn't drill down on that may I introduce my favorite piece of metaplot that was never actually confirmed go ahead when the book Ascension was being written I think it",
+              "t": 878,
+              "tsEstimate": true
+            },
+            {
+              "text": "and his statement was that when Cain killed Abel that was a paradox backlash that created all vampires that up until that point the notion of murder simply didn't exist a new",
+              "t": 900,
+              "tsEstimate": true
+            },
+            {
+              "text": "so the Sabbat uh the reason I I'm focusing in on them is because everything they do a lot of what they do to kind of keep cohesive is based around various",
+              "t": 963,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "if we didn't drill down on that may I introduce my favorite piece of metaplot that was never actually confirmed go ahead when the book Ascension was being written I think it",
+            "t": 878,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 4,
+          "label": "Key groups linked to occult",
+          "t0": 996,
+          "t1": 1328,
+          "insights": [
+            {
+              "text": "so they gain small attachments to one another within a pack but break any blood bonds which are the mystical bonds that usually vampires use to keep their descendants their child or",
+              "t": 1001,
+              "tsEstimate": true
+            },
+            {
+              "text": "now have a sympathetic bond with everyone else in our cabal so if something goes down correspondence that's a relatively short range I can pull you out of something bad or do",
+              "t": 1063,
+              "tsEstimate": true
+            },
+            {
+              "text": "have collected from somebody we killed in a brutal fashion during the day we dump it into a pot we all take it out we say some weird prayer",
+              "t": 1145,
+              "tsEstimate": true
+            },
+            {
+              "text": "so it links them together and then maybe gives them an extra point of willpower or something it now it makes me wonder if there's like Mage STIs where if my avatar",
+              "t": 1203,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "have collected from somebody we killed in a brutal fashion during the day we dump it into a pot we all take it out we say some weird prayer",
+            "t": 1145,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 5,
+          "label": "Cross‑line variations of occult traits",
+          "t0": 1328,
+          "t1": 1660,
+          "insights": [
+            {
+              "text": "and do that whenever it comes up how do we respectfully introduce the occult that it's a tough question and a really good one and there's no easy answer",
+              "t": 1380,
+              "tsEstimate": true
+            },
+            {
+              "text": "thing you can do is research for example I come from a Neo Pagan face we prefer to use the term Heathen to refer to Norse ritual and Norse religious practices",
+              "t": 1404,
+              "tsEstimate": true
+            },
+            {
+              "text": "do some reading I would potentially try and talk with someone and say hey what about your practices are you comfortable with people understanding knowing and utilizing within a storytelling perspective",
+              "t": 1482,
+              "tsEstimate": true
+            },
+            {
+              "text": "because most people are really excited when you say hey I want to learn about what you're doing so I can tell a story about it because",
+              "t": 1495,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "and do that whenever it comes up how do we respectfully introduce the occult that it's a tough question and a really good one and there's no easy answer",
+            "t": 1380,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 6,
+          "label": "Cultural framing and non‑derogatory use",
+          "t0": 1660,
+          "t1": 1992,
+          "insights": [
+            {
+              "text": "standing up dressed in funny costumes even though it's effectively the same thing I always considered LARPing to be a ritual where at the end of it your virginity returns",
+              "t": 1668,
+              "tsEstimate": true
+            },
+            {
+              "text": "are good introductory ones that a Storyteller can both respectfully research on the Internet or with a few conversations and where introducing it is going to be relatively straightforward I think it's",
+              "t": 1734,
+              "tsEstimate": true
+            },
+            {
+              "text": "NPC be steeped in a European or a euro-american occult tradition fine that's very easy to do you can go out and find books on Aleister Crowley basically anywhere",
+              "t": 1760,
+              "tsEstimate": true
+            },
+            {
+              "text": "a hedonist if not necessarily okay so it was a marketing issue there in the same way that being an Epicurean and a follower of uh epicurus were two wildly different things",
+              "t": 1845,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "standing up dressed in funny costumes even though it's effectively the same thing I always considered LARPing to be a ritual where at the end of it your virginity returns",
+            "t": 1668,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 7,
+          "label": "Sabbat rituals as occult example",
+          "t0": 1992,
+          "t1": 2324,
+          "insights": [
+            {
+              "text": "and the theosophy society in the late 1880s I'm running a Victorian Mage game so I've spent a lot of time like thinking about these elements in particular",
+              "t": 2004,
+              "tsEstimate": true
+            },
+            {
+              "text": "I have missed oh that's that's a societal reference to uh Jack Chick tracks which American preacher who wrote comics for years and had one about how horrible d d was",
+              "t": 2174,
+              "tsEstimate": true
+            },
+            {
+              "text": "Mainline religion where theoretically everything is available on first blush and the learning practice may be a bit more academic and less gated have I laid down a reasonable dichotomy there in",
+              "t": 2233,
+              "tsEstimate": true
+            },
+            {
+              "text": "so even those Mainline religions as we understand them have occult elements within them okay so what I'm learning now is darn near everything in life is a cult that's pardon me",
+              "t": 2303,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "Mainline religion where theoretically everything is available on first blush and the learning practice may be a bit more academic and less gated have I laid down a reasonable dichotomy there in",
+            "t": 2233,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 8,
+          "label": "Adapting Sabbat rituals for Mage",
+          "t0": 2324,
+          "t1": 2656,
+          "insights": [
+            {
+              "text": "to create their own series of hidden wisdoms let me digress sir to pull in some threads that I think could be helpful the nefondi represent the concept of inverted magical practice",
+              "t": 2373,
+              "tsEstimate": true
+            },
+            {
+              "text": "between three forces the creative wild the organizing Weaver and the destructive entropic worm the nefondi and then in the vampire sense the Demonic elements of vampire that there are demons in",
+              "t": 2399,
+              "tsEstimate": true
+            },
+            {
+              "text": "an idea that whenever I read about this Gnostic beliefs so that so the the foundational idea of a gnostic belief is that there is some sort of entity being or force",
+              "t": 2518,
+              "tsEstimate": true
+            },
+            {
+              "text": "year like 63 CE we are all still in Rome and I always wanted to see a gnostic reality TV show which was just someone saying it's actually 63 CE",
+              "t": 2554,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "year like 63 CE we are all still in Rome and I always wanted to see a gnostic reality TV show which was just someone saying it's actually 63 CE",
+            "t": 2554,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 9,
+          "label": "Respectful inclusion of real‑world traditions",
+          "t0": 2656,
+          "t1": 2988,
+          "insights": [
+            {
+              "text": "okay to have other recruitment mechanisms it all depends on on which angle you want to take it so right now my care characters in my Victorian game have gotten glimmers of",
+              "t": 2746,
+              "tsEstimate": true
+            },
+            {
+              "text": "these different occult orders that are happening around London and at the time in 1888 there in the spring of 1888 about six months before the Jack the Ripper murders they know",
+              "t": 2759,
+              "tsEstimate": true
+            },
+            {
+              "text": "and listen they're a bit like the watchers from Buffy or there's another group that I'm thinking of or the talamaska from Anne Rice's books but the reason I like them is",
+              "t": 2892,
+              "tsEstimate": true
+            },
+            {
+              "text": "but in exchange they also offer spirituality courses or something like that an attempted membership the other one is going to be the direct invite where your characters are literally invited to",
+              "t": 2952,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "and listen they're a bit like the watchers from Buffy or there's another group that I'm thinking of or the talamaska from Anne Rice's books but the reason I like them is",
+            "t": 2892,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 10,
+          "label": "Resources and concluding thoughts",
+          "t0": 2988,
+          "t1": 3318,
+          "insights": [
+            {
+              "text": "so far in this podcast is almost everything is a cult there are 10 000 ways to introduce it the the world is overrun with these kind of organizations",
+              "t": 3000,
+              "tsEstimate": true
+            },
+            {
+              "text": "and that probably eight seconds on Wikipedia will give me 900 organizations I never even knew existed absolutely like that there's",
+              "t": 3012,
+              "tsEstimate": true
+            },
+            {
+              "text": "and listen to me there I'm also a friend of Twin Cities by night um and part of their Cold Brew Crew they run actual plays of uh various world of Darkness",
+              "t": 3252,
+              "tsEstimate": true
+            },
+            {
+              "text": "in snowbound places snow Haven will be coming out in Kickstarter maybe at the end of this month maybe in March and that's going to be a fifth edition Dungeons",
+              "t": 3290,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "and that probably eight seconds on Wikipedia will give me 900 organizations I never even knew existed absolutely like that there's",
+            "t": 3012,
+            "tsEstimate": true
+          }
+        }
+      ],
+      "frameworks": [],
+      "takeaways": [
+        "Treat the occult trait as a flexible representation of ritual knowledge rather than a rigid definition.",
+        "Tailor occult and cult mechanics to each WoD line’s paradigm, recognizing differences between Mage, Vampire, etc.",
+        "Research real‑world occult practices and, when possible, consult practitioners to avoid cultural appropriation.",
+        "Use occult traits to design meaningful rituals that create bonds or exchange resources among characters.",
+        "Consult the Guide to the Sabbat for concrete ritual ideas and adapt them thoughtfully for Mage chronicle storytelling."
+      ],
+      "quotes": [
+        {
+          "text": "Mythic thread that there is this body of knowledge that believes that there are certain rules of the universe that through ritual and practice can be unlocked",
+          "t": 296,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "and those links to the yazidi practices of people that Crowley drug a lot of his elements from those things in a particularly early 90s context where a lot of what the",
+          "t": 378,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "if we didn't drill down on that may I introduce my favorite piece of metaplot that was never actually confirmed go ahead when the book Ascension was being written I think it",
+          "t": 878,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "have collected from somebody we killed in a brutal fashion during the day we dump it into a pot we all take it out we say some weird prayer",
+          "t": 1145,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "and do that whenever it comes up how do we respectfully introduce the occult that it's a tough question and a really good one and there's no easy answer",
+          "t": 1380,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "standing up dressed in funny costumes even though it's effectively the same thing I always considered LARPing to be a ritual where at the end of it your virginity returns",
+          "t": 1668,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "Mainline religion where theoretically everything is available on first blush and the learning practice may be a bit more academic and less gated have I laid down a reasonable dichotomy there in",
+          "t": 2233,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "year like 63 CE we are all still in Rome and I always wanted to see a gnostic reality TV show which was just someone saying it's actually 63 CE",
+          "t": 2554,
+          "tsEstimate": true,
+          "located": true
+        }
+      ],
+      "questions": [
+        "What does the source teach about like?",
+        "What does the source teach about there?",
+        "What does the source teach about occult?",
+        "What does the source teach about re?",
+        "How does bomar occult hidden knowledge apply today?"
+      ],
+      "mergedFromMastery": false,
+      "docId": "doc_1787410469839_auaios",
+      "topics": [
+        "writing",
+        "design",
+        "people",
+        "psychology"
+      ],
+      "synthesizedAt": "2026-08-28T19:48:20.450Z"
+    },
+    {
+      "name": "bomar_secret_book_of_john",
+      "agent": "ORACLE",
+      "engine": "extractive-v1+llm",
+      "videoId": null,
+      "url": null,
+      "words": 7607,
+      "durationSec": 3043,
+      "tsMode": "estimate",
+      "generatedAt": "2026-08-22T14:54:30.009Z",
+      "contentHash": "c1e25bc8668c",
+      "title": "John’s Revelation of the One and the Cosmic Aeons",
+      "thesis": "The text presents a visionary revelation given to John that defines the ultimate, ineffable One and outlines a complex hierarchy of aeons, luminaries, and divine powers, explaining the fall of Sophia, the rise of Yaldabaoth, and the collaborative creation of humanity.",
+      "chapters": [
+        {
+          "idx": 1,
+          "label": "John’s encounter with the Pharisee",
+          "t0": 0,
+          "t1": 320,
+          "insights": [
+            {
+              "text": "[Music] the secret book of john narrated by matthew schmitz the teaching of the savior the teaching of the savior and the revelation of the mysteries",
+              "t": 0,
+              "tsEstimate": true
+            },
+            {
+              "text": "and the world shook i was afraid and look i saw within the light someone standing by me as i was looking it seemed to be an elderly person again it changed",
+              "t": 95,
+              "tsEstimate": true
+            },
+            {
+              "text": "for it is established itself it is eternal since it does not need anything for it is absolutely complete it has never lacked anything in order to be completed by it rather",
+              "t": 216,
+              "tsEstimate": true
+            },
+            {
+              "text": "it is always absolutely complete in light the one is illimitable since there is nothing before it to limit it unfathomable since there is nothing before it to fathom it immeasurable since",
+              "t": 229,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "for it is established itself it is eternal since it does not need anything for it is absolutely complete it has never lacked anything in order to be completed by it rather",
+            "t": 216,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 2,
+          "label": "Desert vision of the One",
+          "t0": 320,
+          "t1": 640,
+          "insights": [
+            {
+              "text": "and provides all the realms he reflects on his image everywhere sees it in the spring of the spirit and becomes enamored of his luminous water for his image is in the",
+              "t": 384,
+              "tsEstimate": true
+            },
+            {
+              "text": "spring of pure luminous water surrounding him his thought became a reality and she who appeared in his presence in shining light came forth she is the first power who preceded everything",
+              "t": 397,
+              "tsEstimate": true
+            },
+            {
+              "text": "human the holy spirit the triple male the triple power the androgynous one with three names the aeon among the invisible beings the first to come forth barbalo asked the invisible virgin",
+              "t": 446,
+              "tsEstimate": true
+            },
+            {
+              "text": "and the light glorifying it word followed will for the anointed the divine self-generated created everything by the word life eternal will mind and foreknowledge stood together and glorified the invisible spirit",
+              "t": 633,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "spring of pure luminous water surrounding him his thought became a reality and she who appeared in his presence in shining light came forth she is the first power who preceded everything",
+            "t": 397,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 3,
+          "label": "Attributes of the ineffable One",
+          "t0": 640,
+          "t1": 960,
+          "insights": [
+            {
+              "text": "and who constitutes an aeon conceived of a thought from herself with the conception of the invisible spirit and foreknowledge she wanted to bring forth something like herself without the consent of",
+              "t": 861,
+              "tsEstimate": true
+            },
+            {
+              "text": "and was misshapen when sophia saw what her desire had produced it changed into the figure of a snake with the face of a lion its eyes were like flashing bolts of",
+              "t": 909,
+              "tsEstimate": true
+            },
+            {
+              "text": "offspring yaldabaoth yaldabaoth's world order this is the first ruler the arkhan who took great power from his mother then he left her",
+              "t": 947,
+              "tsEstimate": true
+            },
+            {
+              "text": "and moved away from the place where he was born he took control and created for himself other aeons with luminous fire which still exists he mated with the mindlessness in him",
+              "t": 956,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "offspring yaldabaoth yaldabaoth's world order this is the first ruler the arkhan who took great power from his mother then he left her",
+            "t": 947,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 4,
+          "label": "The first aeons and divine family",
+          "t0": 960,
+          "t1": 1280,
+          "insights": [
+            {
+              "text": "and produced authorities for himself the name of the first is athoth whom generations call the reaper the second is hamas who is the jealous eye the third is kalila umbri the",
+              "t": 969,
+              "tsEstimate": true
+            },
+            {
+              "text": "fourth is yabel the fifth is adonaius who is called sebeoth the sixth is cain whom generations of people call the sun the seventh is able the eighth is ever seen the",
+              "t": 982,
+              "tsEstimate": true
+            },
+            {
+              "text": "ninth is yobel the tenth is amupiel the eleventh is melkier adonain the twelfth is bilais who was over the depth of the underworld yaldabaoth stationed seven kings one for each sphere",
+              "t": 994,
+              "tsEstimate": true
+            },
+            {
+              "text": "no other god beside me since he did not know from where his own strength had come the rulers each created seven powers for themselves",
+              "t": 1052,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "no other god beside me since he did not know from where his own strength had come the rulers each created seven powers for themselves",
+            "t": 1052,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 5,
+          "label": "Four luminaries and their realms",
+          "t0": 1280,
+          "t1": 1600,
+          "insights": [
+            {
+              "text": "and appeared in human shape the entire realm of the first ruler quaked and the foundations of the abyss shook the bottom side of the waters above the material world was lit",
+              "t": 1378,
+              "tsEstimate": true
+            },
+            {
+              "text": "network of limbs and trunk with all the parts properly arranged the first one who is raphael began by creating the head abroad created the skull meniguestrowith created the brain esther ekme",
+              "t": 1478,
+              "tsEstimate": true
+            },
+            {
+              "text": "the right eye taspamoka the left eye euronumos the right ear biswam the left ear akiorim the nose banan efrom the lips ah men the teeth ibikan the molars basilia adame the",
+              "t": 1490,
+              "tsEstimate": true
+            },
+            {
+              "text": "and noren the bones gesoul the stomach aggro mauma the heart bano the lungs sostrapal the liver and a simalar the spleen the pithro the intestines biblo the kidneys the sinews the",
+              "t": 1549,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "and appeared in human shape the entire realm of the first ruler quaked and the foundations of the abyss shook the bottom side of the waters above the material world was lit",
+            "t": 1378,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 6,
+          "label": "Sophia’s fall and Yaldabaoth’s birth",
+          "t0": 1600,
+          "t1": 1920,
+          "insights": [
+            {
+              "text": "right ankle aeol the left ankle tirana the right foot bastan its toes archentecta seven have been empowered over all these michael uriel asminatus sephistoel amurium britrum amyorps those who are over",
+              "t": 1650,
+              "tsEstimate": true
+            },
+            {
+              "text": "but for a long time their creation did not stir or move at all when the mother wanted to take back the power she had relinquished to the first ruler she prayed",
+              "t": 1792,
+              "tsEstimate": true
+            },
+            {
+              "text": "to the most merciful mother father of the all with a sacred command the mother father sent five luminaries down upon the place of the angels of the first ruler they advised",
+              "t": 1805,
+              "tsEstimate": true
+            },
+            {
+              "text": "had compassion for the mother's power that had been removed from the first ruler the archons might be able to overpower the psychical perceptible body once again so with its benevolent",
+              "t": 1883,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "but for a long time their creation did not stir or move at all when the mother wanted to take back the power she had relinquished to the first ruler she prayed",
+            "t": 1792,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 7,
+          "label": "Yaldabaoth’s archons and powers",
+          "t0": 1920,
+          "t1": 2240,
+          "insights": [
+            {
+              "text": "and made a great commotion the rulers brought adam into the shadow of death so that they might produce a figure again from earth water fire",
+              "t": 1958,
+              "tsEstimate": true
+            },
+            {
+              "text": "the middle of paradise i shall teach you what the secret of their life is the plan they devise together the nature of their spirit the root of their tree is bitter",
+              "t": 2018,
+              "tsEstimate": true
+            },
+            {
+              "text": "savior laughed and said the serpent instructed them to eat of the wickedness of sexual desire and destruction so that adam might be of use to the servant the first ruler knew",
+              "t": 2076,
+              "tsEstimate": true
+            },
+            {
+              "text": "shall make their minds sluggish that they may neither understand nor discern the creation of eve enlightened insight hid herself within adam the first ruler wanted to take her from adam's side",
+              "t": 2125,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "shall make their minds sluggish that they may neither understand nor discern the creation of eve enlightened insight hid herself within adam the first ruler wanted to take her from adam's side",
+            "t": 2125,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 8,
+          "label": "Creation of Adam by the authorities",
+          "t0": 2240,
+          "t1": 2560,
+          "insights": [
+            {
+              "text": "and awakened their minds yaldabaoth defiles eve when the elderbeoth realized that the humans had withdrawn from him he cursed his earth he found the woman as she was preparing herself for",
+              "t": 2248,
+              "tsEstimate": true
+            },
+            {
+              "text": "he displayed his angels the ignorance within him and he threw the humans out of paradise and cloaked them in thick darkness the first ruler saw the young woman standing next to",
+              "t": 2274,
+              "tsEstimate": true
+            },
+            {
+              "text": "because of the first ruler he planted sexual desire within the woman who belongs to adam through intercourse the first ruler produced duplicate bodies",
+              "t": 2331,
+              "tsEstimate": true
+            },
+            {
+              "text": "and he blew some of his false spirit into them he placed these two rulers over the elements so that they might rule over the cave when adam came to know the",
+              "t": 2341,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "he displayed his angels the ignorance within him and he threw the humans out of paradise and cloaked them in thick darkness the first ruler saw the young woman standing next to",
+            "t": 2274,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 9,
+          "label": "Anatomical description of the first human",
+          "t0": 2560,
+          "t1": 2880,
+          "insights": [
+            {
+              "text": "and the eternal light of the human when the first ruler realized that these people were exalted above him and could think better than he he wanted to grasp their thought he",
+              "t": 2660,
+              "tsEstimate": true
+            },
+            {
+              "text": "because of the bondage of forgetfulness their sins have been hidden they have been bound with dimensions times and seasons and fate is master of all the first ruler regretted everything that",
+              "t": 2720,
+              "tsEstimate": true
+            },
+            {
+              "text": "look like the partners of these women and filled the women with the spirit of darkness that they had concocted and with evil they brought gold silver gifts copper iron metal",
+              "t": 2808,
+              "tsEstimate": true
+            },
+            {
+              "text": "and all sorts of things they brought great anxieties to the people who followed them leading them astray with many deceptions these people grew old without experiencing pleasure",
+              "t": 2821,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "because of the bondage of forgetfulness their sins have been hidden they have been bound with dimensions times and seasons and fate is master of all the first ruler regretted everything that",
+            "t": 2720,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 10,
+          "label": "Cosmic order and humanity’s role",
+          "t0": 2880,
+          "t1": 3042,
+          "insights": [
+            {
+              "text": "i am the forethought of pure light i am the thought of the virgin spirit who raises you to a place of honor arise remember that you have heard",
+              "t": 2959,
+              "tsEstimate": true
+            },
+            {
+              "text": "and trace your root which is i the compassionate guard yourself against the angels of misery the demons of chaos and all who entrap you and beware of deep sleep",
+              "t": 2970,
+              "tsEstimate": true
+            },
+            {
+              "text": "and communicate secretly to your spiritual friends this is the mystery of the unshakable generation the savior communicated this to john for him to record",
+              "t": 3007,
+              "tsEstimate": true
+            },
+            {
+              "text": "a mystery and at once the savior disappeared then john went to the other disciples and reported what the savior had told him jesus christ amen the secret book according to john",
+              "t": 3030,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "a mystery and at once the savior disappeared then john went to the other disciples and reported what the savior had told him jesus christ amen the secret book according to john",
+            "t": 3030,
+            "tsEstimate": true
+          }
+        }
+      ],
+      "frameworks": [
+        {
+          "text": "shall make their minds sluggish that they may neither understand nor discern the creation of eve enlightened insight hid herself within adam the first ruler wanted to take her from adam's side",
+          "t": 2125,
+          "located": true,
+          "tsEstimate": true
+        },
+        {
+          "text": "he displayed his angels the ignorance within him and he threw the humans out of paradise and cloaked them in thick darkness the first ruler saw the young woman standing next to",
+          "t": 2274,
+          "located": true,
+          "tsEstimate": true
+        },
+        {
+          "text": "and appeared in human shape the entire realm of the first ruler quaked and the foundations of the abyss shook the bottom side of the waters above the material world was lit",
+          "t": 1378,
+          "located": true,
+          "tsEstimate": true
+        },
+        {
+          "text": "because of the bondage of forgetfulness their sins have been hidden they have been bound with dimensions times and seasons and fate is master of all the first ruler regretted everything that",
+          "t": 2720,
+          "located": true,
+          "tsEstimate": true
+        },
+        {
+          "text": "savior laughed and said the serpent instructed them to eat of the wickedness of sexual desire and destruction so that adam might be of use to the servant the first ruler knew",
+          "t": 2076,
+          "located": true,
+          "tsEstimate": true
+        },
+        {
+          "text": "but for a long time their creation did not stir or move at all when the mother wanted to take back the power she had relinquished to the first ruler she prayed",
+          "t": 1792,
+          "located": true,
+          "tsEstimate": true
+        }
+      ],
+      "takeaways": [
+        "The ultimate reality is portrayed as an unnameable, limitless One that transcends conventional deity concepts, inviting a re‑evaluation of what is considered divine.",
+        "The cosmos is organized into a layered hierarchy of aeons and luminaries, suggesting that spiritual reality consists of multiple interrelated realms.",
+        "Human beings are depicted as the product of a coordinated effort among several divine powers, implying that humanity embodies a synthesis of multiple divine qualities.",
+        "Sophia’s unauthorized act and the resulting Yaldabaoth serve as a cautionary illustration of the consequences of acting without alignment to higher wisdom.",
+        "The detailed anatomy of Adam symbolically maps divine attributes onto the human body, encouraging contemplation of the integrated nature of body, mind, and spirit."
+      ],
+      "quotes": [
+        {
+          "text": "for it is established itself it is eternal since it does not need anything for it is absolutely complete it has never lacked anything in order to be completed by it rather",
+          "t": 216,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "spring of pure luminous water surrounding him his thought became a reality and she who appeared in his presence in shining light came forth she is the first power who preceded everything",
+          "t": 397,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "offspring yaldabaoth yaldabaoth's world order this is the first ruler the arkhan who took great power from his mother then he left her",
+          "t": 947,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "no other god beside me since he did not know from where his own strength had come the rulers each created seven powers for themselves",
+          "t": 1052,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "and appeared in human shape the entire realm of the first ruler quaked and the foundations of the abyss shook the bottom side of the waters above the material world was lit",
+          "t": 1378,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "but for a long time their creation did not stir or move at all when the mother wanted to take back the power she had relinquished to the first ruler she prayed",
+          "t": 1792,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "shall make their minds sluggish that they may neither understand nor discern the creation of eve enlightened insight hid herself within adam the first ruler wanted to take her from adam's side",
+          "t": 2125,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "he displayed his angels the ignorance within him and he threw the humans out of paradise and cloaked them in thick darkness the first ruler saw the young woman standing next to",
+          "t": 2274,
+          "tsEstimate": true,
+          "located": true
+        }
+      ],
+      "questions": [
+        "What does the source teach about he?",
+        "What does the source teach about spirit?",
+        "What does the source teach about she?",
+        "What does the source teach about her?",
+        "How does bomar secret book of john apply today?"
+      ],
+      "mergedFromMastery": false,
+      "docId": "doc_1787410470081_x6sidk",
+      "topics": [
+        "spirituality",
+        "consciousness"
+      ],
+      "synthesizedAt": "2026-08-28T19:49:06.542Z"
+    },
+    {
+      "name": "dispenza_inner_mission",
+      "agent": "ORACLE",
+      "engine": "extractive-v1+llm",
+      "videoId": null,
+      "url": null,
+      "words": 12093,
+      "durationSec": 4837,
+      "tsMode": "estimate",
+      "generatedAt": "2026-08-22T14:54:30.224Z",
+      "contentHash": "4dc1e4b78e95",
+      "title": "Breaking the Past: Consciousness, Conditioning, and Creating New Reality",
+      "thesis": "Our habitual thoughts and emotions are rooted in past memories, creating a predictable future through a conditioning loop. By becoming consciously aware of these patterns, shifting our energetic frequency, and choosing the unknown, we can break the loop and actively co‑create a new personal reality.",
+      "chapters": [
+        {
+          "idx": 1,
+          "label": "Retreat introduction and purpose",
+          "t0": 0,
+          "t1": 484,
+          "insights": [
+            {
+              "text": "and if you do it enough times the body begins to believe that 24 hours a day seven days a week 365 days a year the body as the unconscious mind doesn't",
+              "t": 292,
+              "tsEstimate": true
+            },
+            {
+              "text": "then crisis trauma disease diagnosis loss betrayal something has to cause us then to wake up and it's usually crisis or emergency where a person reaches their lowest level where they just",
+              "t": 373,
+              "tsEstimate": true
+            },
+            {
+              "text": "and they look my goodness i've been feeling suffering for the last 20 years i didn't even know it was suffering or guilt it's just the way i feel",
+              "t": 411,
+              "tsEstimate": true
+            },
+            {
+              "text": "then that is unfamiliar territory that is the unknown for most people and the hardest part about change in most people's lives is not making the same choices that did they did",
+              "t": 442,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "and if you do it enough times the body begins to believe that 24 hours a day seven days a week 365 days a year the body as the unconscious mind doesn't",
+            "t": 292,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 2,
+          "label": "The brain as a memory bank",
+          "t0": 484,
+          "t1": 968,
+          "insights": [
+            {
+              "text": "to recondition your body to a new mind but then most people get up in the morning and they're beginning to think about all the experiences they want in their life",
+              "t": 548,
+              "tsEstimate": true
+            },
+            {
+              "text": "and most people in their lives are trying to create a new personal reality as the same personality and it doesn't work",
+              "t": 830,
+              "tsEstimate": true
+            },
+            {
+              "text": "and over again by the time we're 35 years old we go on autopilot and 95 percent of who we are at that point is just a set of programs and",
+              "t": 849,
+              "tsEstimate": true
+            },
+            {
+              "text": "then most people replace it with a pretty uncomfortable feeling they get angry they get frustrated they get impatient they get disrespectful because now the body is craving the feeling",
+              "t": 905,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "then most people replace it with a pretty uncomfortable feeling they get angry they get frustrated they get impatient they get disrespectful because now the body is craving the feeling",
+            "t": 905,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 3,
+          "label": "Living in the familiar past",
+          "t0": 968,
+          "t1": 1452,
+          "insights": [
+            {
+              "text": "no longer react and think in predictable ways our environment no longer controls our feelings and thoughts and that in order for us to truly change we couldn't live in the program",
+              "t": 1028,
+              "tsEstimate": true
+            },
+            {
+              "text": "so you're sitting in the presence of that emotion and your body's off schedule it loves to judge at around 11 o'clock in the morning but you're off schedule there's",
+              "t": 1213,
+              "tsEstimate": true
+            },
+            {
+              "text": "the person in front of me how about dr joe i gotta find somebody to judge and your body is just looking for the hit of those chemicals so",
+              "t": 1238,
+              "tsEstimate": true
+            },
+            {
+              "text": "and the chaos that's created from that most people can't handle it because they don't know what to do with it so the solution then is to get up",
+              "t": 1342,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "so you're sitting in the presence of that emotion and your body's off schedule it loves to judge at around 11 o'clock in the morning but you're off schedule there's",
+            "t": 1213,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 4,
+          "label": "The conditioning loop of thought and emotion",
+          "t0": 1452,
+          "t1": 1936,
+          "insights": [
+            {
+              "text": "stress it's time to run to hide or to fight and so people spend 70 percent of their life living in the state",
+              "t": 1626,
+              "tsEstimate": true
+            },
+            {
+              "text": "surviving so people are always picking the worst reality in their mind and combining a thought with the emotion and they're conditioning their body into a genetic destiny how many people are",
+              "t": 1660,
+              "tsEstimate": true
+            },
+            {
+              "text": "because the adrenaline from stress is telling you to run fight and hide but social morris say you can't do any of those things so now you're stepping on the gas",
+              "t": 1754,
+              "tsEstimate": true
+            },
+            {
+              "text": "and at this level there's an explosion called the big bang and all of a sudden energy can't slow any anymore before it divides and becomes polarized",
+              "t": 1870,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "surviving so people are always picking the worst reality in their mind and combining a thought with the emotion and they're conditioning their body into a genetic destiny how many people are",
+            "t": 1660,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 5,
+          "label": "Crisis as a trigger for awareness",
+          "t0": 1936,
+          "t1": 2420,
+          "insights": [
+            {
+              "text": "problem in your life or that condition is net that has never changed what are your thoughts about it it's not something pleasant is it",
+              "t": 2086,
+              "tsEstimate": true
+            },
+            {
+              "text": "and they gotta pass through these layers that have become their identity and most people don't know how to make their way through so they do a little bit and",
+              "t": 2210,
+              "tsEstimate": true
+            },
+            {
+              "text": "more connection you'll experience a greater level of mind how many people understand now this is important because in order for us to do that a person has to go from a",
+              "t": 2291,
+              "tsEstimate": true
+            },
+            {
+              "text": "bank of your known identity called the neocortex are you with me still and then you do that properly your brain waves move from that agitated aroused high beta state into a",
+              "t": 2341,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "and they gotta pass through these layers that have become their identity and most people don't know how to make their way through so they do a little bit and",
+            "t": 2210,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 6,
+          "label": "Choosing the unknown over the known",
+          "t0": 2420,
+          "t1": 2904,
+          "insights": [
+            {
+              "text": "and if you can regulate and learn how to create elevated emotions these emotions down here are pain and guilt and shame and unworthiness and suffering and anger and frustration and patience",
+              "t": 2473,
+              "tsEstimate": true
+            },
+            {
+              "text": "and resentment and competition and envy and jealousy and importance these are these are all those slower frequency emotions and when you cross over into oneness or wholeness energy moves into your",
+              "t": 2486,
+              "tsEstimate": true
+            },
+            {
+              "text": "heart and you start feeling gratitude appreciation kindness care joy bliss ecstasy these are faster frequencies and that's how you know you're getting closer to the unified field are you with me",
+              "t": 2498,
+              "tsEstimate": true
+            },
+            {
+              "text": "and the lack is driving more thoughts then most people spend their whole life living in lack how many people understand and in this realm of course because of duality",
+              "t": 2788,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "and the lack is driving more thoughts then most people spend their whole life living in lack how many people understand and in this realm of course because of duality",
+            "t": 2788,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 7,
+          "label": "Quantum frequency and reality creation",
+          "t0": 2904,
+          "t1": 3388,
+          "insights": [
+            {
+              "text": "now you're moving closer to the eternal present moment are you with me still now we have labored for years and we have worked really hard this week to be able to",
+              "t": 2908,
+              "tsEstimate": true
+            },
+            {
+              "text": "shed our identity and suppress the neocortex and the thinking memory bank and literally literally become someone else a consciousness in this realm called the quantum field where there's nothing material the",
+              "t": 2921,
+              "tsEstimate": true
+            },
+            {
+              "text": "here it doesn't exist local in space and time we could say everything exists as a possibility non-local or what we call the wave function in quantum physics are you with me",
+              "t": 3000,
+              "tsEstimate": true
+            },
+            {
+              "text": "and the way we've talked about it this week remember as you go into the department store you have a mirror over here and a mirror over here and you",
+              "t": 3286,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "shed our identity and suppress the neocortex and the thinking memory bank and literally literally become someone else a consciousness in this realm called the quantum field where there's nothing material the",
+            "t": 2921,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 8,
+          "label": "Stress, survival, and perceived separation",
+          "t0": 3388,
+          "t1": 3872,
+          "insights": [
+            {
+              "text": "then to create a thought that you are outside of that problem the best way i can describe it is you are out of that box in another box",
+              "t": 3430,
+              "tsEstimate": true
+            },
+            {
+              "text": "with me still now there's a caveat because if you do this and you return to your life now remember that box has everything to do with your consciousness you are contributing",
+              "t": 3570,
+              "tsEstimate": true
+            },
+            {
+              "text": "still turn the person next to you and explain clear [Music] [Applause] so let's just use an example let's say that you have a dynamic in your job with a co-worker that",
+              "t": 3631,
+              "tsEstimate": true
+            },
+            {
+              "text": "you just can't get along with or something isn't being resolved or you have an issue with some person in your life your ex i don't know i'm making stuff up",
+              "t": 3644,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "still turn the person next to you and explain clear [Music] [Applause] so let's just use an example let's say that you have a dynamic in your job with a co-worker that",
+            "t": 3631,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 9,
+          "label": "Raising consciousness to transcend programs",
+          "t0": 3872,
+          "t1": 4356,
+          "insights": [
+            {
+              "text": "and you say to yourself it's never going to change well that thought has a frequency too and that adds to reality [Music] and how you think",
+              "t": 4075,
+              "tsEstimate": true
+            },
+            {
+              "text": "the program that you run how do you behave how do you speak you rush do you push you complain [Music] pick a fight what do you do give me a couple",
+              "t": 4160,
+              "tsEstimate": true
+            },
+            {
+              "text": "of those so we're all faced with great opportunities brilliantly disguised as impossible situations and in order for you to change boxes you've got to move to a greater level of consciousness",
+              "t": 4172,
+              "tsEstimate": true
+            },
+            {
+              "text": "but i didn't react the entire time i just just kept remembering there's another box and every day i just went to that box and i drew my body to me",
+              "t": 4256,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "but i didn't react the entire time i just just kept remembering there's another box and every day i just went to that box and i drew my body to me",
+            "t": 4256,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 10,
+          "label": "Present‑moment action and willful change",
+          "t0": 4356,
+          "t1": 4837,
+          "insights": [
+            {
+              "text": "and the door closes until you change your energy again how many people understand so now write down a few elevated frequencies or emotions you would feel when it resolves freedom relief",
+              "t": 4362,
+              "tsEstimate": true
+            },
+            {
+              "text": "broaden your awareness and sense its depth in front of you behind you on both sides of you i'm going to ask you to open up into this field",
+              "t": 4460,
+              "tsEstimate": true
+            },
+            {
+              "text": "right let's do it glasses off watch is off cell phones off so sit up eyes closed take a breath [Music] and relax your body feel [Music] your body",
+              "t": 4586,
+              "tsEstimate": true
+            },
+            {
+              "text": "oneness wholeness find it feel it stay aware [Applause] of it become it in the blackness [Music] and remember [Music] this feeling be calm that frequency feel it [Music] stay connected to",
+              "t": 4671,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "and the door closes until you change your energy again how many people understand so now write down a few elevated frequencies or emotions you would feel when it resolves freedom relief",
+            "t": 4362,
+            "tsEstimate": true
+          }
+        }
+      ],
+      "frameworks": [
+        {
+          "name": "Conditioning Loop",
+          "summary": "A cyclical process where past‑linked thoughts trigger emotions, which reinforce the same thoughts, creating a self‑sustaining pattern that locks the individual in a familiar past."
+        },
+        {
+          "name": "Quantum Energy Model",
+          "summary": "Posits that each thought carries a frequency; matching frequencies reproduce the same reality, so changing thought frequency changes energetic output and thus reality."
+        },
+        {
+          "name": "Present‑Moment Awareness Framework",
+          "summary": "Encourages conscious observation of thoughts, emotions, and bodily sensations to detach from conditioned programs, enabling choice of new responses and higher‑level consciousness."
+        }
+      ],
+      "takeaways": [
+        "Identify when you are replaying past‑based thoughts each morning and consciously interrupt the loop before it dictates your emotions.",
+        "Redirect attention from external problems to the present moment, thereby lowering the emotional frequency that sustains conditioning.",
+        "Cultivate a will stronger than conditioned programs by practicing daily awareness meditation and deliberately choosing new thoughts, actions, and feelings.",
+        "When uncomfortable emotions arise, resist the habit of distraction; instead, observe the feeling without reacting to prevent reinforcement of the loop.",
+        "Manage stress hormones through breathwork or grounding techniques to keep focus broad, maintain energetic coherence, and avoid the survival‑mode separation.",
+        "Recognize that your personality is a product of repeated thought‑action‑feeling cycles; actively redesign these cycles to create a different personal reality."
+      ],
+      "quotes": [
+        {
+          "text": "and if you do it enough times the body begins to believe that 24 hours a day seven days a week 365 days a year the body as the unconscious mind doesn't",
+          "t": 292,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "then most people replace it with a pretty uncomfortable feeling they get angry they get frustrated they get impatient they get disrespectful because now the body is craving the feeling",
+          "t": 905,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "so you're sitting in the presence of that emotion and your body's off schedule it loves to judge at around 11 o'clock in the morning but you're off schedule there's",
+          "t": 1213,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "surviving so people are always picking the worst reality in their mind and combining a thought with the emotion and they're conditioning their body into a genetic destiny how many people are",
+          "t": 1660,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "and they gotta pass through these layers that have become their identity and most people don't know how to make their way through so they do a little bit and",
+          "t": 2210,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "and the lack is driving more thoughts then most people spend their whole life living in lack how many people understand and in this realm of course because of duality",
+          "t": 2788,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "shed our identity and suppress the neocortex and the thinking memory bank and literally literally become someone else a consciousness in this realm called the quantum field where there's nothing material the",
+          "t": 2921,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "still turn the person next to you and explain clear [Music] [Applause] so let's just use an example let's say that you have a dynamic in your job with a co-worker that",
+          "t": 3631,
+          "tsEstimate": true,
+          "located": true
+        }
+      ],
+      "questions": [
+        "What does the source teach about re?",
+        "What does the source teach about then?",
+        "What does the source teach about there?",
+        "What does the source teach about body?",
+        "How does dispenza inner mission apply today?"
+      ],
+      "mergedFromMastery": false,
+      "docId": "doc_1787410470294_axzfvs",
+      "topics": [
+        "consciousness",
+        "psychology",
+        "mindset",
+        "health",
+        "spirituality"
+      ],
+      "synthesizedAt": "2026-08-28T19:49:51.925Z"
+    },
+    {
+      "name": "dispenza_seminar",
+      "agent": "ORACLE",
+      "engine": "extractive-v1+llm",
+      "videoId": null,
+      "url": null,
+      "words": 13298,
+      "durationSec": 5319,
+      "tsMode": "estimate",
+      "generatedAt": "2026-08-22T14:54:30.456Z",
+      "contentHash": "407a854b8334",
+      "title": "Transforming Identity Through Neuroplasticity and Consciousness",
+      "thesis": "The speaker argues that creating a new personal reality requires consciously changing one’s personality by rewiring thoughts, emotions, and behaviors. By using neuroplastic principles, meditation, and future‑oriented mental rehearsal, individuals can fire new neural pathways, reshape their biology, and become the conscious observer of their own program.",
+      "chapters": [
+        {
+          "idx": 1,
+          "label": "Retreating from constant stimulation",
+          "t0": 0,
+          "t1": 532,
+          "insights": [
+            {
+              "text": "good morning thank you thank you i think i'm in the right place my dear friend dawson church is a jewel isn't he i want you to turn to the person next",
+              "t": 0,
+              "tsEstimate": true
+            },
+            {
+              "text": "serious health conditions they're creating better opportunities and better lives for themselves new careers their healing old scars and wounds that kept them connected to the past",
+              "t": 244,
+              "tsEstimate": true
+            },
+            {
+              "text": "look just like you that most people in their life wait for that crisis or the trauma the disease or the diagnosis some kind of loss betrayal in their life before they",
+              "t": 264,
+              "tsEstimate": true
+            },
+            {
+              "text": "take lack or unworthiness wealthy person would never feel that way so most people try to create a new personal reality as the same personality",
+              "t": 486,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "look just like you that most people in their life wait for that crisis or the trauma the disease or the diagnosis some kind of loss betrayal in their life before they",
+            "t": 264,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 2,
+          "label": "Learning forms synaptic connections",
+          "t0": 532,
+          "t1": 1064,
+          "insights": [
+            {
+              "text": "and it's a fact that by the time we're 35 years old we become memorized to a set of automatic programs behaviors beliefs perceptions emotional reactions that function subconsciously so",
+              "t": 550,
+              "tsEstimate": true
+            },
+            {
+              "text": "then the first process of change then would become conscious of your unconscious thoughts yes or no and because of the size of the frontal lobe which is 40 percent of your",
+              "t": 562,
+              "tsEstimate": true
+            },
+            {
+              "text": "so conscious of those unconscious thoughts like i can't what's wrong with me it's too hard i'll never change i'll never make it i'm too tired nobody loves me those are the",
+              "t": 618,
+              "tsEstimate": true
+            },
+            {
+              "text": "because we've studied this so much most people wait for their wealth to feel abundant and worthy they wait for their success to feel empowerment they wait for the healing to feel",
+              "t": 840,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "and it's a fact that by the time we're 35 years old we become memorized to a set of automatic programs behaviors beliefs perceptions emotional reactions that function subconsciously so",
+            "t": 550,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 3,
+          "label": "Aligning thoughts, emotions, and experience",
+          "t0": 1064,
+          "t1": 1596,
+          "insights": [
+            {
+              "text": "no come on and if feelings and emotions are the end product of past experiences and you remember experiences better because you remember how they feel the moment you wake up in",
+              "t": 1080,
+              "tsEstimate": true
+            },
+            {
+              "text": "and it's living in the same past experience 24 hours a day seven days a week 365 days a year yes or no",
+              "t": 1202,
+              "tsEstimate": true
+            },
+            {
+              "text": "and the latest research on memory says that 50 percent of what you're talking about isn't even the truth that you make stuff up you embellish it that memory is creative",
+              "t": 1272,
+              "tsEstimate": true
+            },
+            {
+              "text": "now reason this with me great experiments have been done on the fact that we emit light and information that you are an electromagnetic being that you are emitting energy and information",
+              "t": 1543,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "and the latest research on memory says that 50 percent of what you're talking about isn't even the truth that you make stuff up you embellish it that memory is creative",
+            "t": 1272,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 4,
+          "label": "Neurochemical conditioning makes behaviors innate",
+          "t0": 1596,
+          "t1": 2128,
+          "insights": [
+            {
+              "text": "because that's survival but when the event is over the body rests parasympathetic nervous system turns back on long-term building projects start to occur you're starting to heal",
+              "t": 1635,
+              "tsEstimate": true
+            },
+            {
+              "text": "you need to feel unworthy because it reaffirms the emotional state are you still with me now it gets a little bit weird here because we got a big frontal lobe",
+              "t": 1717,
+              "tsEstimate": true
+            },
+            {
+              "text": "then reason this with me if you can turn on the stress response just by thought alone and the hormones of stress give the brain body a rush of energy",
+              "t": 1827,
+              "tsEstimate": true
+            },
+            {
+              "text": "and turned into chemistry the heart the center of oneness the center of wholeness your first step to divinity right here the bridge your connection to the unified field it loses its",
+              "t": 2089,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "because that's survival but when the event is over the body rests parasympathetic nervous system turns back on long-term building projects start to occur you're starting to heal",
+            "t": 1635,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 5,
+          "label": "From knowledge to mastery integration",
+          "t0": 2128,
+          "t1": 2660,
+          "insights": [
+            {
+              "text": "going to fulfill some lack but it never does are you with me still and people then all of a sudden after 30 years they have their car they have their house",
+              "t": 2233,
+              "tsEstimate": true
+            },
+            {
+              "text": "clothes you're going to wear next thing you know you're dressed and your body is always following your mind but it's following it to the known are you with me still",
+              "t": 2487,
+              "tsEstimate": true
+            },
+            {
+              "text": "and watch the same television shows and then you get in front of the mirror at night and you put your lotions and potions and creams on and floss the same way",
+              "t": 2511,
+              "tsEstimate": true
+            },
+            {
+              "text": "now your environment isn't going to control how you think and feel yes or no what if you were to play soft music in the background or put ear plugs in",
+              "t": 2649,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "going to fulfill some lack but it never does are you with me still and people then all of a sudden after 30 years they have their car they have their house",
+            "t": 2233,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 6,
+          "label": "Why waiting for crisis hinders growth",
+          "t0": 2660,
+          "t1": 3192,
+          "insights": [
+            {
+              "text": "and your body is going to buck and kick like an unbridled stallion i'm busy i got a lot to do i got emails to check i got meetings to go to",
+              "t": 2685,
+              "tsEstimate": true
+            },
+            {
+              "text": "then you settled your body back down into the present moment and you kept taking it out of the past sooner or later the animal is going to surrender yes or no",
+              "t": 2734,
+              "tsEstimate": true
+            },
+            {
+              "text": "of shape how in shape their wealth their social status i've seen it happen on all cultures all ages all kinds of people are you with me still so",
+              "t": 2956,
+              "tsEstimate": true
+            },
+            {
+              "text": "and as your brain waves slow down all of a sudden you're connecting to that autonomic nervous system that wants to just do one thing create order and balance in your body",
+              "t": 3190,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "and your body is going to buck and kick like an unbridled stallion i'm busy i got a lot to do i got emails to check i got meetings to go to",
+            "t": 2685,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 7,
+          "label": "Thoughts as energy influencing biology",
+          "t0": 3192,
+          "t1": 3724,
+          "insights": [
+            {
+              "text": "and you can walk around while they're in the meditation you can look at them like this and there are tears of joy rolling down their face they are being baptized by",
+              "t": 3375,
+              "tsEstimate": true
+            },
+            {
+              "text": "and all of a sudden that heart of yours begins to open and the innate capacity in you to give to take care of to nurture to serve is who we really",
+              "t": 3471,
+              "tsEstimate": true
+            },
+            {
+              "text": "no longer in separation are you with me still so imagine this imagine i always say that the thought that you think is the electrical charge in the quantum field",
+              "t": 3496,
+              "tsEstimate": true
+            },
+            {
+              "text": "see the energy in the room drop and we do because hey if you're using your best friend to reaffirm your addiction to suffering hello am i getting too close and",
+              "t": 3657,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "see the energy in the room drop and we do because hey if you're using your best friend to reaffirm your addiction to suffering hello am i getting too close and",
+            "t": 3657,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 8,
+          "label": "Consciousness observing the program",
+          "t0": 3724,
+          "t1": 4256,
+          "insights": [
+            {
+              "text": "and all frequency carries information so imagine then 750 people in the room opening their heart with an elevated emotion like the joy for existence the love for life the inspiration to",
+              "t": 3828,
+              "tsEstimate": true
+            },
+            {
+              "text": "and if all that frequency carries information they lay the thought the intent on that energy and what if you had 50 people in the front of the room wearing heart rate",
+              "t": 3849,
+              "tsEstimate": true
+            },
+            {
+              "text": "and you can't tell me that you're too old to do this because i saw them connect and one lady in her late 70s said i lost my spiritual virginity today [Applause]",
+              "t": 4217,
+              "tsEstimate": true
+            },
+            {
+              "text": "and imagine we're capturing amplitudes of energy that have never been recorded in the history of neuroscience and we can say when that occurs she can't make her brain do that it's",
+              "t": 4242,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "and you can't tell me that you're too old to do this because i saw them connect and one lady in her late 70s said i lost my spiritual virginity today [Applause]",
+            "t": 4217,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 9,
+          "label": "Future‑oriented mental rehearsal",
+          "t0": 4256,
+          "t1": 4788,
+          "insights": [
+            {
+              "text": "fear whatever's happening between their ears is more real than anything that's happened in their external environment now think about this if you're having a full-on sensory experience without your senses what",
+              "t": 4300,
+              "tsEstimate": true
+            },
+            {
+              "text": "i want to be with doers imagine we were in italy just a few months ago running an advanced workshop i have a whole new team of neuroscientists that we're working with",
+              "t": 4417,
+              "tsEstimate": true
+            },
+            {
+              "text": "the experience you know so second day friday afternoon i'm introducing a new meditation and we have a room of 600 plus people and i'm in the stage",
+              "t": 4479,
+              "tsEstimate": true
+            },
+            {
+              "text": "and the brain scientists are watching the screen and just saying she's having a massive seizure now they've never seen anything like this before here's the here's the the humor in the",
+              "t": 4524,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "and the brain scientists are watching the screen and just saying she's having a massive seizure now they've never seen anything like this before here's the here's the the humor in the",
+            "t": 4524,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 10,
+          "label": "Living in the unknown versus the known",
+          "t0": 4788,
+          "t1": 5319,
+          "insights": [
+            {
+              "text": "hallucinations or vivid imagery suppress the drives of the body create antioxidants for healing release chemicals like valium that that um sedate the analytical mind",
+              "t": 4796,
+              "tsEstimate": true
+            },
+            {
+              "text": "of the box so she tells the story of how the divine connected to her and said hey you know imagery and profound information i've always been with you welcome",
+              "t": 4866,
+              "tsEstimate": true
+            },
+            {
+              "text": "faster the frequency the shorter amount of time it should take to produce effects in your life yes or no and people who do this work always say the same thing it",
+              "t": 5003,
+              "tsEstimate": true
+            },
+            {
+              "text": "and people then in your life will say something's up with him he must have changed his medication today because as dawson said your nervous system is the greatest pharmacist in the",
+              "t": 5212,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "of the box so she tells the story of how the divine connected to her and said hey you know imagery and profound information i've always been with you welcome",
+            "t": 4866,
+            "tsEstimate": true
+          }
+        }
+      ],
+      "frameworks": [],
+      "takeaways": [
+        "Schedule regular breaks from external stimuli to create mental space for self‑observation and rewiring.",
+        "Identify habitual thoughts, consciously interrupt them, and replace them with empowering, future‑focused thoughts each day.",
+        "Practice daily meditation or mental rehearsal of desired emotions to fire new neural pathways and reshape your biology.",
+        "Shift your emotional focus to the future you want rather than waiting for external circumstances to trigger those feelings.",
+        "Recognize that your personality is a program; by observing it you become the consciousness that can rewrite it."
+      ],
+      "quotes": [
+        {
+          "text": "look just like you that most people in their life wait for that crisis or the trauma the disease or the diagnosis some kind of loss betrayal in their life before they",
+          "t": 264,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "and it's a fact that by the time we're 35 years old we become memorized to a set of automatic programs behaviors beliefs perceptions emotional reactions that function subconsciously so",
+          "t": 550,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "and the latest research on memory says that 50 percent of what you're talking about isn't even the truth that you make stuff up you embellish it that memory is creative",
+          "t": 1272,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "because that's survival but when the event is over the body rests parasympathetic nervous system turns back on long-term building projects start to occur you're starting to heal",
+          "t": 1635,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "going to fulfill some lack but it never does are you with me still and people then all of a sudden after 30 years they have their car they have their house",
+          "t": 2233,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "and your body is going to buck and kick like an unbridled stallion i'm busy i got a lot to do i got emails to check i got meetings to go to",
+          "t": 2685,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "see the energy in the room drop and we do because hey if you're using your best friend to reaffirm your addiction to suffering hello am i getting too close and",
+          "t": 3657,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "and you can't tell me that you're too old to do this because i saw them connect and one lady in her late 70s said i lost my spiritual virginity today [Applause]",
+          "t": 4217,
+          "tsEstimate": true,
+          "located": true
+        }
+      ],
+      "questions": [
+        "What does the source teach about re?",
+        "What does the source teach about then?",
+        "What does the source teach about yes?",
+        "What does the source teach about same?",
+        "How does dispenza seminar apply today?"
+      ],
+      "mergedFromMastery": false,
+      "docId": "doc_1787410470605_23dqq2",
+      "topics": [
+        "psychology",
+        "mindset",
+        "consciousness",
+        "spirituality",
+        "health"
+      ],
+      "synthesizedAt": "2026-08-28T19:50:42.961Z"
+    },
+    {
+      "name": "hicks_dyer_universe",
+      "agent": "ORACLE",
+      "engine": "extractive-v1+llm",
+      "videoId": null,
+      "url": null,
+      "words": 26847,
+      "durationSec": 10739,
+      "tsMode": "markers",
+      "generatedAt": "2026-08-22T14:54:30.872Z",
+      "contentHash": "3f1bbc559bbd",
+      "title": "Harnessing Thought Momentum for Alignment with Source Energy",
+      "thesis": "The source explains that the universe responds to the vibration of genuine feeling rather than spoken words, and that thought momentum builds rapidly, so aligning with a high‑frequency state during the brief post‑sleep or quiet‑night window enables effective co‑creation with source energy, while forced affirmations create resistance.",
+      "chapters": [
+        {
+          "idx": 1,
+          "label": "The universe hears feeling, not words",
+          "t0": 180,
+          "t1": 193,
+          "insights": [
+            {
+              "text": "Since 1987 or 88, I uh someone sent me a a big collection of cassette tapes and um I started listening to them and uh then we made contact maybe a dozen years or so ago and uh I've been just a incredible fan of Abraham.",
+              "t": 180,
+              "tsEstimate": false
+            },
+            {
+              "text": "um using the the two words inspire, inspir uh on this planet a couple of thousand years ago named Patanjali and he said um when you are inspired by some great purpose, some extraordinary project that all of your thoughts break their bonds, your your mind tran…",
+              "t": 180,
+              "tsEstimate": false
+            },
+            {
+              "text": "Instead, as soon as you wake up, you remember the trouble that you had yesterday and you think about being at work and you think about the dilemma and you think about the discomfort and you think about the discord and as you focus for as little as 17 seconds,…",
+              "t": 193,
+              "tsEstimate": false
+            },
+            {
+              "text": "Well, that's a wonderful thing when you once you get that momentum going but like the 17 second rule apply to that as well.",
+              "t": 193,
+              "tsEstimate": false
+            }
+          ],
+          "quote": {
+            "text": "Since 1987 or 88, I uh someone sent me a a big collection of cassette tapes and um I started listening to them and uh then we made contact maybe a dozen years or so ago and uh I've been just a incredible fan of Abraham.",
+            "t": 180,
+            "tsEstimate": false
+          }
+        },
+        {
+          "idx": 2,
+          "label": "Momentum of thought and the law of attraction",
+          "t0": 193,
+          "t1": 193,
+          "insights": [
+            {
+              "text": "Um, and when she was 11, 10, nine, whatever years old, she used to always complain to me about uh my fathering, about my parenting, you know, giving me lots of advice about I do this wrong and I do that wrong.",
+              "t": 193,
+              "tsEstimate": false
+            },
+            {
+              "text": "and she stood on her hands and put her hips on and, you know, rolled her eyes back, you know, that 10-year-old kind of look and said, \"Uh, you're telling me that I actually picked you to be my father and pick mom to be my\" I said, \"Exactly right.\" I said, \"An…",
+              "t": 193,
+              "tsEstimate": false
+            },
+            {
+              "text": "I grew up with rage in my heart towards uh this man who could uh walk away and uh and just never look back and never pay any support and never even ask a question about his three boys or anything.",
+              "t": 193,
+              "tsEstimate": false
+            },
+            {
+              "text": "M because the if you were to ask me or if I would just tell you the most significant moment in my life was in 1974 when I was 34 years old and I was at his grave in Buxy, Mississippi.",
+              "t": 193,
+              "tsEstimate": false
+            }
+          ],
+          "quote": {
+            "text": "Um, and when she was 11, 10, nine, whatever years old, she used to always complain to me about uh my fathering, about my parenting, you know, giving me lots of advice about I do this wrong and I do that wrong.",
+            "t": 193,
+            "tsEstimate": false
+          }
+        },
+        {
+          "idx": 3,
+          "label": "Sleep, unconsciousness, and the reset window",
+          "t0": 193,
+          "t1": 206,
+          "insights": [
+            {
+              "text": "So recently we've been talking a lot about your point of attraction because most people have no idea that they are emanating a signal and that everything that comes to them is coming in response to that signal.",
+              "t": 193,
+              "tsEstimate": false
+            },
+            {
+              "text": "So as you accept responsibility for what your point of attraction is and you deliberately try first thing in the morning to maintain that pure frequency that holds no resistance in it longer after a little while takes about 20 or 30 or 40 or 50 days of gettin…",
+              "t": 193,
+              "tsEstimate": false
+            },
+            {
+              "text": "Please call it step four.\" Because when you hang around on that high-flying disc consistently and and make it all the way through breakfast without falling off or maybe even till lunchtime or maybe even through the day and then you begin making the associatio…",
+              "t": 193,
+              "tsEstimate": false
+            },
+            {
+              "text": "So, now I'm on this high-flying disc and I feel really good and I've been there for a while and things are letting me know that I'm there because I'm rendevooing with nice people and traffic's nice to me and I'm zigging and zagging and finding good parking pl…",
+              "t": 193,
+              "tsEstimate": false
+            }
+          ],
+          "quote": {
+            "text": "So recently we've been talking a lot about your point of attraction because most people have no idea that they are emanating a signal and that everything that comes to them is coming in response to that signal.",
+            "t": 193,
+            "tsEstimate": false
+          }
+        },
+        {
+          "idx": 4,
+          "label": "Generalizing versus specifying negative thoughts",
+          "t0": 206,
+          "t1": 246,
+          "insights": [
+            {
+              "text": "That's why we're so excited about talking you into first thing in the morning just finding some general thought that feels good and try to stay there until some momentum gets going and show yourself what this day how this day is different because you did that…",
+              "t": 208,
+              "tsEstimate": false
+            },
+            {
+              "text": "uh which is what I tell people in in talks often is that uh when you are when you are in slumber um uh that um your your subconscious mind starts to get programmed you know and if you if the last five five minutes before you're just going off to sleep you're…",
+              "t": 209,
+              "tsEstimate": false
+            },
+            {
+              "text": "But if you choose the disk because you want to feel good and then are inspired from that broader perspective, you got to remember that they've got inner beings too.",
+              "t": 222,
+              "tsEstimate": false
+            },
+            {
+              "text": "That's what I was going to ask you because it's this this book what I've done is uh I've taken the 58 just turns out there's 58 chapters and and and each one of them is just a u a look at I'm going along this way and then suddenly I'm making a left turn or a…",
+              "t": 244,
+              "tsEstimate": false
+            }
+          ],
+          "quote": {
+            "text": "But if you choose the disk because you want to feel good and then are inspired from that broader perspective, you got to remember that they've got inner beings too.",
+            "t": 222,
+            "tsEstimate": false
+          }
+        },
+        {
+          "idx": 5,
+          "label": "Morning alignment and high‑frequency focus",
+          "t0": 246,
+          "t1": 286,
+          "insights": [
+            {
+              "text": "I mean, Esther showed up in a female body of a certain height and certain color hair and certain things and and I showed up in a 6'1 male body and and its hair is falling out and growing in its ears and all of the crazy things that are happening to it.",
+              "t": 262,
+              "tsEstimate": false
+            },
+            {
+              "text": "He didn't mean it in a you know meaning meaning unwanted choices meaning meaning that there are unwanted choices but what we have noticed is that as you have the long longer and longer opportunity to sift through the details of your life and personal preferen…",
+              "t": 265,
+              "tsEstimate": false
+            },
+            {
+              "text": "I was 91 years old and he said uh and I've never forgotten this because it it really resonated with me.",
+              "t": 280,
+              "tsEstimate": false
+            },
+            {
+              "text": "June 27th, I was I woke up and I was writing and five months I wrote morning, noon, and night until I put my neck out of joint.",
+              "t": 283,
+              "tsEstimate": false
+            }
+          ],
+          "quote": {
+            "text": "June 27th, I was I woke up and I was writing and five months I wrote morning, noon, and night until I put my neck out of joint.",
+            "t": 283,
+            "tsEstimate": false
+          }
+        },
+        {
+          "idx": 6,
+          "label": "Night‑time creative resonance",
+          "t0": 286,
+          "t1": 326,
+          "insights": [
+            {
+              "text": "And uh while he behaved in in a pretty crass way uh to uh many people, there was something inside of him that was an absolute knowing that um this is the way this is the way this industry has to go or this is the way this computer business or running his comp…",
+              "t": 287,
+              "tsEstimate": false
+            },
+            {
+              "text": "So it would be constant continual chronic alignment because it was it was in that in those moments of despair that I was feeling that uh when I finally began to to to be grateful for it instead of being feeling sorry for myself that I I became a much more com…",
+              "t": 293,
+              "tsEstimate": false
+            },
+            {
+              "text": "Well, it's uh it's I find, you know, in the last few years, especially, the closer and closer I get to what I think of as divine love, just living from a place of of oneness, that um I'm not nearly as interested in in in hearing the news or in hearing other p…",
+              "t": 303,
+              "tsEstimate": false
+            },
+            {
+              "text": "So a lot of people come to believe in action and words and group consensus and they create to a certain degree but compared to those who tap into this energy stream it is a very mediocre creating.",
+              "t": 324,
+              "tsEstimate": false
+            }
+          ],
+          "quote": {
+            "text": "So a lot of people come to believe in action and words and group consensus and they create to a certain degree but compared to those who tap into this energy stream it is a very mediocre creating.",
+            "t": 324,
+            "tsEstimate": false
+          }
+        },
+        {
+          "idx": 7,
+          "label": "The 17‑second rule and belief formation",
+          "t0": 326,
+          "t1": 367,
+          "insights": [
+            {
+              "text": "Uh, but I mean I couldn't wait for Tuesday night and I was thinking 13 years old and I'm writing I'm writing notes on a show called Life is Worth Living because well I've written 40 books that that could have been the subtitle to but because you're 13 years o…",
+              "t": 330,
+              "tsEstimate": false
+            },
+            {
+              "text": "Fast forward for a little bit and imagine being in the clarity that you're in now walking through Barnes &amp; Noble and knowing that there's something really important there for you.",
+              "t": 340,
+              "tsEstimate": false
+            },
+            {
+              "text": "So he's being given this advice about I am you know and so much of it is in alignment with what what you say but there's a point in there that is so so troubled me as I start because I've read the entire Bhagavad Gita three times now in the last couple of mon…",
+              "t": 343,
+              "tsEstimate": false
+            },
+            {
+              "text": "and then get on the high-flying disc and then I think about you know it's like so so much of our I often give it in in my talks give this example of uh if I gave you a a currency of a of of a million dollars and I said go out and spend this on everything that…",
+              "t": 362,
+              "tsEstimate": false
+            }
+          ],
+          "quote": {
+            "text": "Fast forward for a little bit and imagine being in the clarity that you're in now walking through Barnes &amp; Noble and knowing that there's something really important there for you.",
+            "t": 340,
+            "tsEstimate": false
+          }
+        },
+        {
+          "idx": 8,
+          "label": "Effort, resistance, and the path of least resistance",
+          "t0": 367,
+          "t1": 407,
+          "insights": [
+            {
+              "text": "And how could you live other than what you're living with the source right there calling you forward, calling you forward, calling you forward, and then it's easy to get all the way forward and look back and say, \"Shouldn't have been on that path and shouldn'…",
+              "t": 377,
+              "tsEstimate": false
+            },
+            {
+              "text": "She wants him to be interested in this piece of furniture that she's buying because he always said, \"Let's not junk it up and she worries a little bit that she might be junking it up a little bit as she buys one more thing and drags it home.",
+              "t": 386,
+              "tsEstimate": false
+            },
+            {
+              "text": "when one day the housekeeper had dusted something in her bedroom and the extension cord had fallen behind a very heavy chest and she couldn't get it out easily and she is really laughing as she's trying to engineer how to get it out and about 60 days earlier…",
+              "t": 404,
+              "tsEstimate": false
+            },
+            {
+              "text": "What kind of you have more important things to do than ex than fish extension cords out from under your desk?",
+              "t": 406,
+              "tsEstimate": false
+            }
+          ],
+          "quote": {
+            "text": "What kind of you have more important things to do than ex than fish extension cords out from under your desk?",
+            "t": 406,
+            "tsEstimate": false
+          }
+        },
+        {
+          "idx": 9,
+          "label": "Role of affirmations and authentic feeling",
+          "t0": 407,
+          "t1": 420,
+          "insights": [
+            {
+              "text": "So you know it's a but so many things changed in that but the thing the major change after having this healing experience with this man who is treated some 40 million people over the last 40 years or so um was that um after the a week after the experience um…",
+              "t": 416,
+              "tsEstimate": false
+            },
+            {
+              "text": "I went downstairs and I had a couple of thousand dollars with me and I went down I got $50 bills, a couple of thousand dollars worth of them and I went out to Union Square and all I did all day long from 7:00 in the morning until about 5:00 in the afternoon w…",
+              "t": 419,
+              "tsEstimate": false
+            },
+            {
+              "text": "As long as you're having fun and having meaningful experiences and are enjoying the way life is juxtapositioning you with other things, then there is no reason that you cannot continue to sift through the contrast and give birth to new intentions.",
+              "t": 420,
+              "tsEstimate": false
+            },
+            {
+              "text": "uh the number of children uh born uh into autism for example has gone from 1 in 10,000 to one in a 100 in because like you are coming forth to demand their freedom to be so they're saying I'm going to be so different you are not going to pound this round peg…",
+              "t": 420,
+              "tsEstimate": false
+            }
+          ],
+          "quote": {
+            "text": "His name is called goes by the name John of God in English and um now who am I to ask you whether entities can enter into somebody else's body uh by by the results of what you experienced.",
+            "t": 414,
+            "tsEstimate": false
+          }
+        },
+        {
+          "idx": 10,
+          "label": "Practical steps to tune into source energy",
+          "t0": 420,
+          "t1": 420,
+          "insights": [
+            {
+              "text": "And really what it comes down to, and everyone is doing it to a certain extent, it's that, we were talking about it earlier, the difference between living in a world where you're on lower flying discs and you're just sort of duking it out with each other, dec…",
+              "t": 420,
+              "tsEstimate": false
+            },
+            {
+              "text": "As compared to someone who sets all of that aside, who has the benefit of the desire that's born from that, who now turns to your vortex, gets distracted from all of the issues that prevent you from resonance with well-being, and finds something like a little…",
+              "t": 420,
+              "tsEstimate": false
+            },
+            {
+              "text": "this uh and and I know that being in that state of of being upset is uh you know I've never really quite thought of it that way but uh well mo movie makers have discovered that more people go to the Henry movies the dysfunctional movies than the high-flying d…",
+              "t": 420,
+              "tsEstimate": false
+            },
+            {
+              "text": "Wouldn't it be a lovely thing if they could come together and listen with reason and tune into the source within them and not care whose idea it is, but just revel in the perfection of the idea.",
+              "t": 420,
+              "tsEstimate": false
+            }
+          ],
+          "quote": {
+            "text": "Wouldn't it be a lovely thing if they could come together and listen with reason and tune into the source within them and not care whose idea it is, but just revel in the perfection of the idea.",
+            "t": 420,
+            "tsEstimate": false
+          }
+        }
+      ],
+      "frameworks": [
+        {
+          "name": "17‑Second Momentum Rule",
+          "summary": "A thought repeated for about 17 seconds gains momentum; after roughly four repetitions (≈68 seconds) the thought solidifies into a belief, making early interruption crucial."
+        },
+        {
+          "name": "Path of Least Resistance Model",
+          "summary": "Co‑creation works best when you align with source energy by feeling ease and allowing thoughts to flow naturally, rather than forcing outcomes, which creates vibrational friction."
+        }
+      ],
+      "takeaways": [
+        "Before speaking, check that your words match the emotion you truly feel; the universe registers feeling, not phrasing.",
+        "Use the first few minutes after waking—or the quiet moments around 3 a.m.—to focus on a broad, positive intention before detailed thoughts take hold.",
+        "When a negative thought arises, broaden it rather than fixate on specifics to prevent rapid momentum buildup.",
+        "Limit affirmations to moments when you genuinely embody the stated quality; forced affirmations amplify resistance.",
+        "Interrupt unwanted thought loops before they reach roughly 68 seconds, as the 17‑second buildup quickly solidifies beliefs."
+      ],
+      "quotes": [
+        {
+          "text": "Since 1987 or 88, I uh someone sent me a a big collection of cassette tapes and um I started listening to them and uh then we made contact maybe a dozen years or so ago and uh I've been just a incredible fan of Abraham.",
+          "t": 180,
+          "tsEstimate": false,
+          "located": true
+        },
+        {
+          "text": "Um, and when she was 11, 10, nine, whatever years old, she used to always complain to me about uh my fathering, about my parenting, you know, giving me lots of advice about I do this wrong and I do that wrong.",
+          "t": 193,
+          "tsEstimate": false,
+          "located": true
+        },
+        {
+          "text": "So recently we've been talking a lot about your point of attraction because most people have no idea that they are emanating a signal and that everything that comes to them is coming in response to that signal.",
+          "t": 193,
+          "tsEstimate": false,
+          "located": true
+        },
+        {
+          "text": "But if you choose the disk because you want to feel good and then are inspired from that broader perspective, you got to remember that they've got inner beings too.",
+          "t": 222,
+          "tsEstimate": false,
+          "located": true
+        },
+        {
+          "text": "June 27th, I was I woke up and I was writing and five months I wrote morning, noon, and night until I put my neck out of joint.",
+          "t": 283,
+          "tsEstimate": false,
+          "located": true
+        },
+        {
+          "text": "So a lot of people come to believe in action and words and group consensus and they create to a certain degree but compared to those who tap into this energy stream it is a very mediocre creating.",
+          "t": 324,
+          "tsEstimate": false,
+          "located": true
+        },
+        {
+          "text": "Fast forward for a little bit and imagine being in the clarity that you're in now walking through Barnes &amp; Noble and knowing that there's something really important there for you.",
+          "t": 340,
+          "tsEstimate": false,
+          "located": true
+        },
+        {
+          "text": "What kind of you have more important things to do than ex than fish extension cords out from under your desk?",
+          "t": 406,
+          "tsEstimate": false,
+          "located": true
+        }
+      ],
+      "questions": [
+        "What does the source teach about re?",
+        "What does the source teach about just?",
+        "What does the source teach about there?",
+        "What does the source teach about uh?",
+        "How does hicks dyer universe apply today?"
+      ],
+      "mergedFromMastery": false,
+      "docId": "doc_1787410470951_e41wnz",
+      "topics": [
+        "spirituality",
+        "consciousness",
+        "psychology",
+        "mindset"
+      ],
+      "synthesizedAt": "2026-08-28T19:51:35.734Z"
+    },
+    {
+      "name": "hicks_effortless_manifestation",
+      "agent": "ORACLE",
+      "engine": "extractive-v1+llm",
+      "videoId": null,
+      "url": null,
+      "words": 2095,
+      "durationSec": 838,
+      "tsMode": "estimate",
+      "generatedAt": "2026-08-22T14:54:31.136Z",
+      "contentHash": "511974cba310",
+      "title": "Understanding the Vortex of Creation and Vibrational Alignment",
+      "thesis": "The talk argues that aligning with the \"vortex of creation\"—a vibrational state of pure positive energy—allows effortless manifestation and well‑being, and that redefining selfishness as self‑alignment removes resistance that blocks this flow. It emphasizes that emotions serve as feedback on one’s proximity to the vortex, and that deliberate thought, speech, and action should only be taken when in that state.",
+      "chapters": [
+        {
+          "idx": 1,
+          "label": "Introducing the Vortex Concept",
+          "t0": 0,
+          "t1": 320,
+          "insights": [
+            {
+              "text": "many efforts how much action is necessary just to keep you alive and out of desperation when you're not in the vortex in other words it's a big effort to live this",
+              "t": 62,
+              "tsEstimate": true
+            },
+            {
+              "text": "life when you're counting on your words and your action and your effort to make it happen it's interesting you could just have a conversation with one very well-meaning mother about her",
+              "t": 75,
+              "tsEstimate": true
+            },
+            {
+              "text": "her little boy and put it in the proper perspective when really all she needs to do is step away from whatever's bothering him and way from whatever's bothering her",
+              "t": 101,
+              "tsEstimate": true
+            },
+            {
+              "text": "because I think you should please me instead of you there's some screwy reasoning going on and every time it matters to you to please them instead of you oh it's such",
+              "t": 192,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "because I think you should please me instead of you there's some screwy reasoning going on and every time it matters to you to please them instead of you oh it's such",
+            "t": 192,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 2,
+          "label": "Selfishness as Vibrational Alignment",
+          "t0": 320,
+          "t1": 640,
+          "insights": [
+            {
+              "text": "and the power of your deliberate alignment with it they'll call you lucky many times they'll be jealous of you because they'll watch your fortunes amass and your funds around you",
+              "t": 408,
+              "tsEstimate": true
+            },
+            {
+              "text": "all that is it's like encapsulated condensed straight up source it's pure positive energy it's the holding tank it's the anchor it's the touchstone it's the place where all dreams and wishes",
+              "t": 481,
+              "tsEstimate": true
+            },
+            {
+              "text": "and hopes are held until we find vibrational alignment with them it's the eternal pool of well-being to which each of us have added mightily along the path of our physical experience",
+              "t": 494,
+              "tsEstimate": true
+            },
+            {
+              "text": "right on the brink of it in fact this door to the vortex this imaginary door in a bruh fairytail of the vortex this vibrational entry point is somewhere between hope",
+              "t": 569,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "and hopes are held until we find vibrational alignment with them it's the eternal pool of well-being to which each of us have added mightily along the path of our physical experience",
+            "t": 494,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 3,
+          "label": "Practical Steps to Enter the Vortex",
+          "t0": 640,
+          "t1": 838,
+          "insights": [
+            {
+              "text": "this time-space reality has the wherewithal to give it to you now and the only reason there is a gap between you putting it in the vortex",
+              "t": 752,
+              "tsEstimate": true
+            },
+            {
+              "text": "and I are most appreciative of the role of your intentions in this joyous co-creative experience for additional recordings books DVDs catalogs or to reserve your space at Abraham Hicks law of",
+              "t": 795,
+              "tsEstimate": true
+            },
+            {
+              "text": "attraction workshop please call area code eight three zero seven five five two two nine nine or write to Abraham Hicks publications at post office box six nine zero zero seven zero",
+              "t": 808,
+              "tsEstimate": true
+            },
+            {
+              "text": "San Antonio Texas seven eight two six nine also for an immediate overview of our works and the wealth of free information available to you visit our interactive website at WWF my",
+              "t": 820,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "San Antonio Texas seven eight two six nine also for an immediate overview of our works and the wealth of free information available to you visit our interactive website at WWF my",
+            "t": 820,
+            "tsEstimate": true
+          }
+        }
+      ],
+      "frameworks": [
+        {
+          "name": "Vortex Alignment Process",
+          "summary": "A three‑step method: (1) identify and acknowledge resistance, (2) soften or release that resistance to enter the vortex, and (3) engage in deliberate thinking, speaking, and acting from the vortex to manifest desired outcomes."
+        }
+      ],
+      "takeaways": [
+        "Recognize resistance as the primary barrier to the vortex and consciously work to soften or release it.",
+        "Redefine selfishness as caring for your own vibrational alignment rather than seeking external approval.",
+        "Use your emotions as real‑time indicators of how close you are to the vortex and adjust your focus accordingly.",
+        "Only think, speak, and act when you feel you are in the vortex to ensure purposeful creation.",
+        "Adopt a present‑tense mindset that views desires as already gathered in the vortex, allowing the law of attraction to bring them into experience."
+      ],
+      "quotes": [
+        {
+          "text": "because I think you should please me instead of you there's some screwy reasoning going on and every time it matters to you to please them instead of you oh it's such",
+          "t": 192,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "and hopes are held until we find vibrational alignment with them it's the eternal pool of well-being to which each of us have added mightily along the path of our physical experience",
+          "t": 494,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "San Antonio Texas seven eight two six nine also for an immediate overview of our works and the wealth of free information available to you visit our interactive website at WWF my",
+          "t": 820,
+          "tsEstimate": true,
+          "located": true
+        }
+      ],
+      "questions": [
+        "What does the source teach about vortex?",
+        "What does the source teach about want?",
+        "What does the source teach about re?",
+        "What does the source teach about know?",
+        "How does hicks effortless manifestation apply today?"
+      ],
+      "mergedFromMastery": false,
+      "docId": "doc_1787410471195_8api3e",
+      "topics": [
+        "spirituality",
+        "consciousness",
+        "mindset",
+        "psychology"
+      ],
+      "synthesizedAt": "2026-08-28T19:52:02.933Z"
+    },
+    {
+      "name": "hicks_oprah_law_of_attraction",
+      "agent": "ORACLE",
+      "engine": "extractive-v1",
+      "videoId": null,
+      "url": null,
+      "words": 15101,
+      "durationSec": 6040,
+      "tsMode": "estimate",
+      "generatedAt": "2026-08-22T14:54:31.373Z",
+      "contentHash": "144c78e9f286",
+      "title": "[Music] today we continue on talk to me in our series that we've been",
+      "thesis": "well ronda originally came to us rhonda burns the creator of the secret yes darling girl yeah and she was on a a cruise or at two with us where you're teaching",
+      "chapters": [
+        {
+          "idx": 1,
+          "label": "Tape · Day · Rhonda",
+          "t0": 0,
+          "t1": 604,
+          "insights": [
+            {
+              "text": "here is really an illusionary plane now everybody's calling that the secret the secret is in fact a universal law i'm really as i've said on my show very excited",
+              "t": 74,
+              "tsEstimate": true
+            },
+            {
+              "text": "well ronda originally came to us rhonda burns the creator of the secret yes darling girl yeah and she was on a a cruise or at two with us where you're teaching",
+              "t": 245,
+              "tsEstimate": true
+            },
+            {
+              "text": "and her crew who were filming the secret at the time started taping you is that what we see on the original tape yes and that's abraham that's abraham speaking there and",
+              "t": 339,
+              "tsEstimate": true
+            },
+            {
+              "text": "secret was maybe the best example i've ever seen of someone holding steadily to a thought or an idea and not letting anyone divert them from their idea and law of attraction",
+              "t": 552,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "well ronda originally came to us rhonda burns the creator of the secret yes darling girl yeah and she was on a a cruise or at two with us where you're teaching",
+            "t": 245,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 2,
+          "label": "Had · Even · Children",
+          "t0": 604,
+          "t1": 1208,
+          "insights": [
+            {
+              "text": "talking about the weirdness of this and it doesn't seem weird to us because we've been doing it for so long it's hard for me to remember what life was like before",
+              "t": 854,
+              "tsEstimate": true
+            },
+            {
+              "text": "so he really had that going on with him and someone uplift like motivational speaking not jerry was never a motivator he was more an inspiring in that he always looked for",
+              "t": 878,
+              "tsEstimate": true
+            },
+            {
+              "text": "and rob so that we could meet seth they're the people who channeled right okay they never use that word though i don't even like that word because it means",
+              "t": 1008,
+              "tsEstimate": true
+            },
+            {
+              "text": "so we visited with theo i wasn't sure i wanted to go it was a beautiful poem no weird stuff going on theo relaxed changed her consciousness is the way she spoke",
+              "t": 1197,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "so he really had that going on with him and someone uplift like motivational speaking not jerry was never a motivator he was more an inspiring in that he always looked for",
+            "t": 878,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 3,
+          "label": "Okay · Theo · Day",
+          "t0": 1209,
+          "t1": 1813,
+          "insights": [
+            {
+              "text": "and rhonda burns went to them when she was preparing the secret so continue i'm just trying to find out how esther came to be esther who's channeling that's the word i'll",
+              "t": 1252,
+              "tsEstimate": true
+            },
+            {
+              "text": "use because it's the most all right most people do okay channeling abraham which he's agreed to do for us on next week's show but go ahead",
+              "t": 1265,
+              "tsEstimate": true
+            },
+            {
+              "text": "then the tape recorder clicked off my time is up and there was a girl in the room her name was stevie i never forget her and she said",
+              "t": 1348,
+              "tsEstimate": true
+            },
+            {
+              "text": "15 minutes and right away i felt numb detached and it was a incredible sensation so the timer went off and i said let's do it again",
+              "t": 1519,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "then the tape recorder clicked off my time is up and there was a girl in the room her name was stevie i never forget her and she said",
+            "t": 1348,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 4,
+          "label": "Esther · Hicks · Why",
+          "t0": 1813,
+          "t1": 2417,
+          "insights": [
+            {
+              "text": "her husband jerry hicks is called the law of attraction on the best sellers list right now it's the secret really behind the secret email me with your comments",
+              "t": 2070,
+              "tsEstimate": true
+            },
+            {
+              "text": "and suggestions at oprah.com or call 866 oprah xm [Music] we're back continuing our soul series last week we were talking to esther hicks esther still",
+              "t": 2081,
+              "tsEstimate": true
+            },
+            {
+              "text": "see why people criticize it is that it's all about getting rich there's the moment in the secret where i think somebody puts the check on the ceiling",
+              "t": 2358,
+              "tsEstimate": true
+            },
+            {
+              "text": "and bicycles has hurt it well you know maybe but in fairness as we watched her production unfold and the original secret i haven't watched the second one",
+              "t": 2393,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "and bicycles has hurt it well you know maybe but in fairness as we watched her production unfold and the original secret i haven't watched the second one",
+            "t": 2393,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 5,
+          "label": "Ask · Some · Only",
+          "t0": 2418,
+          "t1": 3022,
+          "insights": [
+            {
+              "text": "well you know though you never stop do you no i mean there's always something more one of the things i really got from reading the law of attraction uh your version",
+              "t": 2464,
+              "tsEstimate": true
+            },
+            {
+              "text": "so beautiful just spend some time with that and and let that revolve to its high itself but i love in the law of attraction i think it's on page 21 where",
+              "t": 2567,
+              "tsEstimate": true
+            },
+            {
+              "text": "then to watch things begin to unfold that's when life's really fun i got that yeah i'm talking to esther hicks here who is i'm saying today the secret behind the secret",
+              "t": 2801,
+              "tsEstimate": true
+            },
+            {
+              "text": "and mutilated some of our chickens and i was so upset i couldn't relax enough to receive them but so once you channel abraham here on exon 156 once you do that",
+              "t": 2924,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "then to watch things begin to unfold that's when life's really fun i got that yeah i'm talking to esther hicks here who is i'm saying today the secret behind the secret",
+            "t": 2801,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 6,
+          "label": "Thoughts · Vibrational · Everything",
+          "t0": 3022,
+          "t1": 3626,
+          "insights": [
+            {
+              "text": "things do not happen because something outside of you is assigning you a lesson it is that as you are living life your response to life causes you to offer vibrations that",
+              "t": 3218,
+              "tsEstimate": true
+            },
+            {
+              "text": "then law of attraction responds to so it's it's a little tricky to say that 9 11 happened for a reason unless you understand that it was the culmination of a lot",
+              "t": 3231,
+              "tsEstimate": true
+            },
+            {
+              "text": "over a long period of time i asked the question because the terror alerts resulted from 9 11 yes and that attack on our country on our beings",
+              "t": 3257,
+              "tsEstimate": true
+            },
+            {
+              "text": "and to become in one moment the full recognized being that you are it's important to know that you came into this body from your non-physical may i interrupt a second",
+              "t": 3554,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "then law of attraction responds to so it's it's a little tricky to say that 9 11 happened for a reason unless you understand that it was the culmination of a lot",
+            "t": 3231,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 7,
+          "label": "Source · Where · Call",
+          "t0": 3626,
+          "t1": 4230,
+          "insights": [
+            {
+              "text": "but the source within them always calls them toward it that's why when you feel enthusiasm you are on the same vibration joseph campbell said follow your bliss",
+              "t": 3766,
+              "tsEstimate": true
+            },
+            {
+              "text": "call of source then feels like frustration in other words it's a slight improvement from where you are is what the call of source always sounds like so 911 came out of",
+              "t": 3837,
+              "tsEstimate": true
+            },
+            {
+              "text": "so many people feeling so powerless for so long that the next logical step for them was something we always say we want to call you through the rage and revenge",
+              "t": 3850,
+              "tsEstimate": true
+            },
+            {
+              "text": "thought that feels better they say you can't sit your radio dial on 6 30 a.m and hear what's being broadcast on 98 points set up in fm or xm1 yeah or",
+              "t": 4088,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "call of source then feels like frustration in other words it's a slight improvement from where you are is what the call of source always sounds like so 911 came out of",
+            "t": 3837,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 8,
+          "label": "Always · Feels · Go",
+          "t0": 4231,
+          "t1": 4835,
+          "insights": [
+            {
+              "text": "and we know how to get there it's 400 miles we head west we never feel discouraged we know we're going to make it even though we're not happy out there in",
+              "t": 4324,
+              "tsEstimate": true
+            },
+            {
+              "text": "the desert we can't wait till we get to san diego we never worry about making it or not we don't get halfway and lose our way and",
+              "t": 4337,
+              "tsEstimate": true
+            },
+            {
+              "text": "and paddle downstream just let go of the oars the current will carry you that's what i always say and see so you know so that stream is what's calling this",
+              "t": 4546,
+              "tsEstimate": true
+            },
+            {
+              "text": "so that i could begin to teach them the power of themselves just like in the wizard of oz which i think is one of the greatest spiritual stories you've always had",
+              "t": 4748,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "and we know how to get there it's 400 miles we head west we never feel discouraged we know we're going to make it even though we're not happy out there in",
+            "t": 4324,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 9,
+          "label": "Years · Energy · Source",
+          "t0": 4835,
+          "t1": 5439,
+          "insights": [
+            {
+              "text": "but maybe i can channel myself here 100 years from now because i think 50 years from now i think first of all the secret your books all of that are elevating",
+              "t": 5030,
+              "tsEstimate": true
+            },
+            {
+              "text": "and grow rich and he was telling the story about a share cropper's daughter who said my mommy's got to have 50 cents and she just stepped",
+              "t": 5079,
+              "tsEstimate": true
+            },
+            {
+              "text": "now she's making a movie called the secret and as they are in the editing production early in our process with them we get this correspondence from her that ron has been",
+              "t": 5260,
+              "tsEstimate": true
+            },
+            {
+              "text": "so rules also should be evolving with with people then when someone stood before jesus dripping their illness he did not",
+              "t": 5330,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "now she's making a movie called the secret and as they are in the editing production early in our process with them we get this correspondence from her that ron has been",
+            "t": 5260,
+            "tsEstimate": true
+          }
+        },
+        {
+          "idx": 10,
+          "label": "Had · Good · Tell",
+          "t0": 5440,
+          "t1": 6040,
+          "insights": [
+            {
+              "text": "so intense we had to stop talking to keep from eating them and then all of a sudden i see a little boy running across the lawn and he came",
+              "t": 5604,
+              "tsEstimate": true
+            },
+            {
+              "text": "and apparently in mine within an hour of that consultation the universe had delivered them all to me because when we activate something without resistance it comes fast boy i love that",
+              "t": 5636,
+              "tsEstimate": true
+            },
+            {
+              "text": "to get for 20 years or the money that you've met well i have to tell you the first time we were started talking about this that's what my best friend gail",
+              "t": 5661,
+              "tsEstimate": true
+            },
+            {
+              "text": "now it really deeply defines explains and opens the door to all of the notions of the secret so i'm really happy to have been able to have the book i've i",
+              "t": 6020,
+              "tsEstimate": true
+            }
+          ],
+          "quote": {
+            "text": "now it really deeply defines explains and opens the door to all of the notions of the secret so i'm really happy to have been able to have the book i've i",
+            "t": 6020,
+            "tsEstimate": true
+          }
+        }
+      ],
+      "frameworks": [],
+      "takeaways": [
+        "then law of attraction responds to so it's it's a little tricky to say that 9 11 happened for a reason unless you understand that it was the culmination of a lot",
+        "and we know how to get there it's 400 miles we head west we never feel discouraged we know we're going to make it even though we're not happy out there in",
+        "call of source then feels like frustration in other words it's a slight improvement from where you are is what the call of source always sounds like so 911 came out of",
+        "the desert we can't wait till we get to san diego we never worry about making it or not we don't get halfway and lose our way and",
+        "well ronda originally came to us rhonda burns the creator of the secret yes darling girl yeah and she was on a a cruise or at two with us where you're teaching"
+      ],
+      "quotes": [
+        {
+          "text": "well ronda originally came to us rhonda burns the creator of the secret yes darling girl yeah and she was on a a cruise or at two with us where you're teaching",
+          "t": 245,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "so he really had that going on with him and someone uplift like motivational speaking not jerry was never a motivator he was more an inspiring in that he always looked for",
+          "t": 878,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "then the tape recorder clicked off my time is up and there was a girl in the room her name was stevie i never forget her and she said",
+          "t": 1348,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "and bicycles has hurt it well you know maybe but in fairness as we watched her production unfold and the original secret i haven't watched the second one",
+          "t": 2393,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "then to watch things begin to unfold that's when life's really fun i got that yeah i'm talking to esther hicks here who is i'm saying today the secret behind the secret",
+          "t": 2801,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "then law of attraction responds to so it's it's a little tricky to say that 9 11 happened for a reason unless you understand that it was the culmination of a lot",
+          "t": 3231,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "call of source then feels like frustration in other words it's a slight improvement from where you are is what the call of source always sounds like so 911 came out of",
+          "t": 3837,
+          "tsEstimate": true,
+          "located": true
+        },
+        {
+          "text": "and we know how to get there it's 400 miles we head west we never feel discouraged we know we're going to make it even though we're not happy out there in",
+          "t": 4324,
+          "tsEstimate": true,
+          "located": true
+        }
+      ],
+      "questions": [
+        "What does the source teach about re?",
+        "What does the source teach about because?",
+        "What does the source teach about know?",
+        "What does the source teach about people?",
+        "How does hicks oprah law of attraction apply today?"
+      ],
+      "mergedFromMastery": false,
+      "docId": "doc_1787410471449_1pov8n"
+    }
+  ]
+}

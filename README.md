@@ -51,6 +51,14 @@ copy instead of npx, `npm i -g shaddai-mcp` then use the `shaddai-mcp` binary.
 - `rag_search` — raw TF-IDF chunk hits (score + source doc) for a query
 - `rag_ask` — retrieves the most relevant passages and returns them with a
   grounded-answer instruction. **Claude synthesizes the answer from the passages.**
+- `get_route` — an agent's step-by-step playbook for a goal, from the shipped
+  knowledge-routes map (`knowledge/routes.json`).
+- `list_digests` — an agent's organized knowledge digests (thesis, chapters,
+  insights, quotes), from `data/rag/kb_<agent>/digests.json`.
+- `eval_retrieval` — retrieval-quality harness over the labeled route set:
+  recall@1/3/5/10, set coverage and MRR per agent and overall, in both
+  `strict` and `normalized` source-id matching. **Retrieval stack only** — it
+  does not reproduce the internal grounding-context variant.
 - `run_agent` — routes a goal to the right agent, injects its knowledge as
   passages, and returns a persona + instruction for Claude to complete the task.
 - `nvidia_skills` — the curated **NVIDIA/skills** catalog: 48 entries with id,
