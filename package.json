@@ -10,8 +10,9 @@
     "node": ">=18"
   },
   "scripts": {
-    "test": "node mcp-server-rag.js --self-test",
-    "test:nvidia": "node test-nvidia-unified.js"
+    "test": "node --test test/*.test.js",
+    "test:nvidia": "node test-nvidia-unified.js",
+    "test:self": "node mcp-server-rag.js --self-test"
   },
   "keywords": [
     "mcp",

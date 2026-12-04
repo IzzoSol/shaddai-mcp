@@ -1,18 +1,20 @@
 'use strict';
+const _SHADDAI_HOME = process.env.SHADDAI_HOME || require('os').homedir();   // was a hardcoded personal path
+
 // Creative tools ported from Shaddai-Frames/skills-shaddai/agent-mcp/server.mjs
 // so the main shaddai MCP carries ONE combined tool surface.
 const fs = require('fs');
 const path = require('path');
 const { spawnSync } = require('child_process');
 
-const FRAMES_REPO = 'C:\\Users\\Brittany\\Shaddai-Frames';
+const FRAMES_REPO = require('path').join(_SHADDAI_HOME, 'Shaddai-Frames');
 const STYLES_DIR = path.join(FRAMES_REPO, 'skills-shaddai', '..', 'vendor', 'lemo-opuscar', 'styles');
 // vendor may live under the frames repo root
 const STYLES_DIR2 = path.join(FRAMES_REPO, 'vendor', 'lemo-opuscar', 'styles');
 const STYLES_DIR_FINAL = fs.existsSync(STYLES_DIR2) ? STYLES_DIR2 : STYLES_DIR;
 const FORGE = path.join(FRAMES_REPO, 'skills-shaddai', 'binary-forge', 'binary-forge.mjs');
 const RECIPES = path.join(FRAMES_REPO, 'skills-shaddai', 'film-styles');
-const TURTLE_STORE = 'C:\\Users\\Brittany\\Shaddai-Beta\\backend\\knowledge\\mastery\\TURTLE';
+const TURTLE_STORE = require('path').join(_SHADDAI_HOME, 'Shaddai-Beta', 'backend', 'knowledge', 'mastery', 'TURTLE');
 const UI_BRIEF = path.join(FRAMES_REPO, 'agents', 'UI-ENGINEERING-BRIEF.md');
 const UI_GUIDE = path.join(FRAMES_REPO, 'agents', 'OPUS-5.5-UI-ENGINEERING.md');
 const HANDOFF = path.join(FRAMES_REPO, 'HANDOFF.md');
@@ -123,7 +125,7 @@ function uiResource(key) {
     return JSON.stringify({ note: 'captured in the LIVE RAG brain — query with rag_search/rag_ask', number: num });
   }
   if (num && paths[num]) { const p = path.join(TURTLE_STORE, paths[num]); if (fs.existsSync(p)) return readFileBounded(p, 12000); }
-  if (num === '02' || k.includes('skill')) { const p = 'C:\\Users\\Brittany\\.agents\\skills\\frontend-design\\SKILL.md'; if (fs.existsSync(p)) return readFileBounded(p, 12000); }
+  if (num === '02' || k.includes('skill')) { const p = require('path').join(_SHADDAI_HOME, '.agents', 'skills', 'frontend-design', 'SKILL.md'); if (fs.existsSync(p)) return readFileBounded(p, 12000); }
   if (k === 'brief') return readFileBounded(UI_BRIEF, 14000);
   if (k === 'guide') return readFileBounded(UI_GUIDE, 14000);
   return JSON.stringify({ note: 'pass 01..20, or brief, or guide', brief: UI_BRIEF });
@@ -337,9 +339,9 @@ function shaddaiWebScan(url) {
     tip: "Use this instead of raw web_scrape for any data you plan to keep."
   });
 }
-function designStudioCatalog() { const p = "C:\\Users\\Brittany\\shaddai-design-studio\\tools\\catalog.json"; if (!require("fs").existsSync(p)) return "NOT FOUND: " + p; const txt = require("fs").readFileSync(p, "utf8"); return txt.length > 8000 ? txt.slice(0,8000) + "\n...[truncated]" : txt; }
-function designStudioGallery() { const p = "C:\\Users\\Brittany\\shaddai-design-studio\\portfolio\\portfolio.json"; if (!require("fs").existsSync(p)) return "NOT FOUND: " + p; const txt = require("fs").readFileSync(p, "utf8"); return txt.length > 8000 ? txt.slice(0,8000) + "\n...[truncated]" : txt; }
-function designStudioLint() { return JSON.stringify({ tool: "dash-visual-lint.mjs", path: "C:\\Users\\Brittany\\shaddai-design-studio\\tools\\dash-visual-lint.mjs", usage: "node tools/dash-visual-lint.mjs <html-file>", note: "Run via shell for UGC ad / game pitch / trailer QA." }); }
+function designStudioCatalog() { const p = require('path').join(_SHADDAI_HOME, 'shaddai-design-studio', 'tools', 'catalog.json'); if (!require("fs").existsSync(p)) return "NOT FOUND: " + p; const txt = require("fs").readFileSync(p, "utf8"); return txt.length > 8000 ? txt.slice(0,8000) + "\n...[truncated]" : txt; }
+function designStudioGallery() { const p = require('path').join(_SHADDAI_HOME, 'shaddai-design-studio', 'portfolio', 'portfolio.json'); if (!require("fs").existsSync(p)) return "NOT FOUND: " + p; const txt = require("fs").readFileSync(p, "utf8"); return txt.length > 8000 ? txt.slice(0,8000) + "\n...[truncated]" : txt; }
+function designStudioLint() { return JSON.stringify({ tool: "dash-visual-lint.mjs", path: require('path').join(_SHADDAI_HOME, 'shaddai-design-studio', 'tools', 'dash-visual-lint.mjs'), usage: "node tools/dash-visual-lint.mjs <html-file>", note: "Run via shell for UGC ad / game pitch / trailer QA." }); }
 function motionGraphicsPlan(style, duration) { return JSON.stringify({ style: style||"hyperframes", duration: duration||"30s", pipeline: ["brief","storyboard","design tokens","components","animation (GSAP)","render (hyperframes)","QA","publish"], tip: "Use hyperframes skill for full pipeline." }); }
 function gamedevSuite() { return JSON.stringify({ repo: "https://github.com/IzzoSol/shaddai-gamedev-tools", description: "MIT-licensed Three.js game-dev suite: flat-library reference, AI SKILLS-HUB, six GENRE-TEMPLATES, MCP bridge.", install: "git clone https://github.com/IzzoSol/shaddai-gamedev-tools.git", use_cases: ["build a 3D game from a prompt", "scaffold a genre template", "query Three.js flat library"] }); }
 function securityScrapePlan(url) { return JSON.stringify({ url: url||"", steps: ["PIKADON: validate URL (SSRF guard)", "web_scrape: fetch + strip", "detect_secrets: scan", "redact_pii: scrub PII", "hall_web_scrape: persist to brain"], tools: ["web_scrape","detect_secrets","redact_pii","hall_web_scrape","aura_ingest"], tip: "PIKADON reviews every step." }); }
@@ -376,7 +378,7 @@ function shaddaiDesignStudioInfo() {
     repo: "https://github.com/IzzoSol/shaddai-design-studio",
     description: "The SHADDAI design studio � design system, visual linter, creative workflow playbooks (UGC ads, game pitches, trailers, long-video-to-shorts).",
     features: ["design system", "visual linter (dash-visual-lint)", "portfolio gallery", "diagram engine", "UGC playbooks"],
-    local: "C:\\Users\\Brittany\\shaddai-design-studio",
+    local: require('path').join(_SHADDAI_HOME, 'shaddai-design-studio'),
     integration: "Use design_studio_catalog, design_studio_gallery, design_studio_lint, motion_graphics_plan. Use shaddai-diagrams skill for validated HTML diagrams.",
     tip: "Run: node tools/serve.mjs. Open portfolio/index.html for the gallery."
   });

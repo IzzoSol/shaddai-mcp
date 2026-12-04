@@ -1,4 +1,6 @@
 'use strict';
+const _SHADDAI_HOME = process.env.SHADDAI_HOME || require('os').homedir();   // was a hardcoded personal path
+
 // Curated SKILL tools - real, hand-authored methodologies from the SHADDAI
 // Obsidian skills catalog, exposed as callable MCP tools. Each description
 // carries the "when to use" trigger so an agent picks the right skill; the
@@ -9,7 +11,7 @@ const path = require('path');
 const CATALOG_CANDIDATES = [
   path.join(__dirname, 'data', 'skills-catalog.json'),
   path.join(__dirname, '..', 'backend', 'data', 'skills-catalog.json'),
-  'C:/Users/Brittany/Shaddai-Beta/backend/data/skills-catalog.json',
+  require('path').join(_SHADDAI_HOME, 'Shaddai-Beta', 'backend', 'data', 'skills-catalog.json'),
 ];
 
 let _catalog = null;

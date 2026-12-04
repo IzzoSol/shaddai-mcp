@@ -206,6 +206,25 @@ const API_KEY = process.env.SHADDAI_API_KEY || ''; // optional — gate access t
 //    trusted channel, but create_agent / set_spend_policy / revoke move money —
 //    so they should not be exposed by default.
 const MONEY_ENABLED = String(process.env.SHADDAI_ENABLE_MONEY || '').toLowerCase() === '1' || String(process.env.SHADDAI_ENABLE_MONEY || '').toLowerCase() === 'true';
+//    Same idea for tools that WRITE state or send messages on the operator's
+//    behalf (Telegram posts, schedules, bridges, workflows…): off unless
+//    SHADDAI_ENABLE_WRITE=1. Disabled tools are hidden from tools/list too.
+const _on = (v) => /^(1|true|yes|on)$/i.test(String(v || ''));
+const WRITE_ENABLED = _on(process.env.SHADDAI_ENABLE_WRITE);
+// Real money, escrow, purchases, paid jobs, agent wallets and spend policy.
+const MONEY_TOOLS = new Set(['shaddai_create_agent', 'shaddai_set_spend_policy', 'shaddai_revoke_agent', 'shaddai_get_agent_ledger',
+  'x402_intent', 'x402_confirm', 'plot_buy', 'zerox_virtuals_job', 'zerox_record_deal', 'mastery_create']);
+// State changes and outbound messages.
+const WRITE_TOOLS = new Set(['hall_post', 'hall_bind', 'hall_daily_bonus', 'hall_claim_referral', 'sched_add', 'sched_cancel',
+  'bridge_register', 'bridge_call', 'directory_register', 'workflow_create', 'workflow_run', 'forge_spawn_sub', 'forge_delegate',
+  'forge_complete_work', 'zerox_paper_open', 'zerox_paper_close', 'graph_log_discovery', 'aura_ingest', 'shaddai_capture']);
+function toolAllowed(name) {
+  if (MONEY_TOOLS.has(name)) return MONEY_ENABLED;
+  if (WRITE_TOOLS.has(name)) return WRITE_ENABLED;
+  return true;
+}
+// Telegram destinations hall_post may use (comma list). Empty = only the bound default chat.
+const HALL_CHAT_ALLOW = new Set(String(process.env.SHADDAI_HALL_CHAT_IDS || '').split(',').map((x) => x.trim()).filter(Boolean));
 
 // 4) Lightweight token bucket: cap tools/call throughput so a runaway client
 //    cannot drain paid `/api/ask` quota or hammer the API.
@@ -1141,8 +1160,11 @@ async function callTool(name, args) {
 
   // Least-privilege gate: money tools refuse unless the operator explicitly
   // enabled them (SHADDAI_ENABLE_MONEY=1). Defensive default (PIKADON).
-  if (!MONEY_ENABLED && /^shaddai_(create_agent|set_spend_policy|revoke_agent|get_agent_ledger)$/.test(name)) {
+  if (MONEY_TOOLS.has(name) && !MONEY_ENABLED) {
     throw new Error('Money tools are disabled by default (PIKADON). To enable, set SHADDAI_ENABLE_MONEY=1 in the server env.');
+  }
+  if (WRITE_TOOLS.has(name) && !WRITE_ENABLED) {
+    throw new Error('Write tools are disabled by default (PIKADON). To enable, set SHADDAI_ENABLE_WRITE=1 in the server env.');
   }
 
   if (name === 'shaddai_list_agents') return AGENTS_INFO;
@@ -1218,7 +1240,7 @@ async function callTool(name, args) {
       '  Backend tools: ' + toolCount + '\\n' +
       '  MCP tools loaded: ' + TOOLS.length + '\\n' +
       '  NVIDIA skill tools: ' + NVIDIA_TOOL_NAMES.size + '\\n' +
-      '  Money gate: ' + (MONEY_ENABLED ? 'ON' : 'OFF') + '\\n' +
+      '  Money gate: ' + (MONEY_ENABLED ? 'ON' : 'OFF') + ' · Write gate: ' + (WRITE_ENABLED ? 'ON' : 'OFF') + '\\n' +
       '  Rate limit: ' + RATE_MAX_PER_SEC + '/s\\n' +
       '  Backend tool names cached: ' + BACKEND_TOOL_NAMES.size;
   }
@@ -2124,6 +2146,9 @@ async function callTool(name, args) {
   }
 
   if (name === 'hall_post') {
+    if (args.chat_id != null && args.chat_id !== '' && !HALL_CHAT_ALLOW.has(String(args.chat_id))) {
+      return 'hall_post: chat_id ' + String(args.chat_id).slice(0, 32) + ' is not in SHADDAI_HALL_CHAT_IDS. Leave chat_id empty to post to the default hall.';
+    }
     const r = await ecoTelegram.post(args.text, args.chat_id);
     if (r.error) return 'hall_post: ' + r.error;
     return 'Posted to @ShaddaiHall (message ' + r.message_id + ').';
@@ -2365,7 +2390,7 @@ rl.on('line', async (line) => {
       } });
     } else if (method === 'tools/list') {
       await loadBackendTools();
-      send({ jsonrpc: '2.0', id, result: { tools: TOOLS } });
+      send({ jsonrpc: '2.0', id, result: { tools: TOOLS.filter((t) => toolAllowed(t.name)) } });
     } else if (method === 'tools/call') {
       if (!allowRequest()) {
         if (id !== undefined) send({ jsonrpc: '2.0', id, error: { code: -32005, message: 'Rate limit exceeded: ' + RATE_MAX_PER_SEC + ' tool calls/sec. Retry shortly.' } });
@@ -2383,7 +2408,7 @@ rl.on('line', async (line) => {
   }
 });
 
-process.stderr.write('shaddai-unified-mcp v' + VERSION + ' ready → ' + API + ' | money=' + (MONEY_ENABLED ? 'ON' : 'OFF') + ' | rate=' + RATE_MAX_PER_SEC + '/s\n');
+process.stderr.write('shaddai-unified-mcp v' + VERSION + ' ready → ' + API + ' | money=' + (MONEY_ENABLED ? 'ON' : 'OFF') + ' | write=' + (WRITE_ENABLED ? 'ON' : 'OFF') + ' | rate=' + RATE_MAX_PER_SEC + '/s\n');
 
 // Allow importing as a module (for tests / federation door).
 module.exports = { callTool, TOOLS, AGENTS_INFO, API };
