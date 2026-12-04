@@ -148,3 +148,13 @@ Logs go to **stderr**; stdout is reserved for the MCP protocol.
 Source-available. You may use this server and its knowledge for your own personal
 or commercial work, but you may not redistribute the code or the knowledge base
 contents in a competing product. See LICENSE.
+
+## Security switches
+| Env | Default | Effect |
+|---|---|---|
+| `SHADDAI_ENABLE_MONEY=1` | off | Enables money tools: agent wallets and spend policy, `x402_intent`/`x402_confirm`, `plot_buy`, paid Virtuals jobs, deal recording, mastery pricing. |
+| `SHADDAI_ENABLE_WRITE=1` | off | Enables tools that change state or send messages: `hall_post`, `hall_bind`, schedules, bridges, workflows, forge delegation, paper trades. |
+| `SHADDAI_HALL_CHAT_IDS` | empty | Comma list of Telegram chat IDs `hall_post` may target. Empty means only the default hall. |
+| `SHADDAI_HOME` | your home folder | Base folder for local studio and skill paths. |
+
+Disabled tools are hidden from `tools/list` and refused if called. `web_scrape` accepts https only, checks every redirect hop, and validates the IP it actually connects to, which blocks private, loopback, link-local, CGNAT, reserved and IPv4-mapped addresses and stops DNS rebinding.
