@@ -148,3 +148,9 @@ Logs go to **stderr**; stdout is reserved for the MCP protocol.
 Source-available. You may use this server and its knowledge for your own personal
 or commercial work, but you may not redistribute the code or the knowledge base
 contents in a competing product. See LICENSE.
+
+## License & attribution
+
+Licensed under the [Apache License 2.0](LICENSE). Copyright 2026 Israel Hicks (IzzoSol).
+
+Originally created by [IzzoSol](https://github.com/IzzoSol). If you redistribute this project or build on it, keep the [NOTICE](NOTICE) file with your copy, as Apache-2.0 section 4(d) requires, and credit IzzoSol in your README and in any user-facing about or credits screen.

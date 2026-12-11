@@ -1,3 +1,5 @@
+// Copyright 2026 Israel Hicks (IzzoSol)
+// SPDX-License-Identifier: Apache-2.0
 'use strict';
 // ─── NVIDIA skills tools ──────────────────────────────────────────────────────
 // Exposes the curated NVIDIA/skills catalog (48 entries) as callable MCP tools.

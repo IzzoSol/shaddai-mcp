@@ -1,3 +1,5 @@
+// Copyright 2026 Israel Hicks (IzzoSol)
+// SPDX-License-Identifier: Apache-2.0
 'use strict';
 // Curated SKILL tools - real, hand-authored methodologies from the SHADDAI
 // Obsidian skills catalog, exposed as callable MCP tools. Each description

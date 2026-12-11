@@ -26,7 +26,7 @@
     "cosmos",
     "tao"
   ],
-  "license": "MIT",
+  "license": "Apache-2.0",
   "files": [
     "mcp-unified.js",
     "creative-tools.js",

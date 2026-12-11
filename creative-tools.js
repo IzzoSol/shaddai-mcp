@@ -1,3 +1,5 @@
+// Copyright 2026 Israel Hicks (IzzoSol)
+// SPDX-License-Identifier: Apache-2.0
 'use strict';
 // Creative tools ported from Shaddai-Frames/skills-shaddai/agent-mcp/server.mjs
 // so the main shaddai MCP carries ONE combined tool surface.

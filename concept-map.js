@@ -1,3 +1,5 @@
+// Copyright 2026 Israel Hicks (IzzoSol)
+// SPDX-License-Identifier: Apache-2.0
 'use strict';
 // Domain concept map: bridges user vocabulary to corpus vocabulary so
 // semantic retrieval works. 'making a commercial' -> cinematography terms.

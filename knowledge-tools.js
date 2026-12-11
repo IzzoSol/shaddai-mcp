@@ -1,3 +1,5 @@
+// Copyright 2026 Israel Hicks (IzzoSol)
+// SPDX-License-Identifier: Apache-2.0
 'use strict';
 // Knowledge frameworks as callable tools. Each returns a full, usable
 // playbook (not a summary) so agents can actually work from it.
