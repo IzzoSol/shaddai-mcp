@@ -1,3 +1,5 @@
+REM Copyright 2026 Israel Hicks (IzzoSol)
+REM SPDX-License-Identifier: Apache-2.0
 @echo off
 setlocal
 title SHADDAI MCP — Public Edition · Verify

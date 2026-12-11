@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# Copyright 2026 Israel Hicks (IzzoSol)
+# SPDX-License-Identifier: Apache-2.0
 set -e
 cd "$(dirname "$0")"
 

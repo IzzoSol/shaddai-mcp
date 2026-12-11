@@ -1,3 +1,5 @@
+// Copyright 2026 Israel Hicks (IzzoSol)
+// SPDX-License-Identifier: Apache-2.0
 'use strict';
 // Live stdio test: boots mcp-unified.js as a child process and exercises the
 // NVIDIA tool wiring (nvidia_skills + skills_search) over real JSON-RPC.

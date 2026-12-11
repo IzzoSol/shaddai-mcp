@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// Copyright 2026 Israel Hicks (IzzoSol)
+// SPDX-License-Identifier: Apache-2.0
 /**
  * mcp-server-rag.js — SHADDAI RAG + Agents MCP server (PUBLIC EDITION)
  *
