@@ -11,6 +11,11 @@ route to.
 
 ## One-line install (no setup)
 
+This repo ships two servers: the key-free RAG council (`shaddai-mcp`,
+`mcp-server-rag.js`, 7 tools) and the full unified surface
+(`shaddai-mcp-unified`, `mcp-unified.js`, 522 tools live via `tools/list`).
+Package version 3.3.0 applies to both.
+
 Add to Claude Code:
 
 ```bash
@@ -99,8 +104,7 @@ traversal is rejected before any filesystem access.
 
 ## What you can actually do with it
 
-This isn't just a persona plugin — it ships **7 agent knowledge bases** (85 source
-documents across the mastery stores) so your answers come with receipts, not vibes.
+This isn't just a persona plugin — it ships **7 agent knowledge bases** (85 source documents bundled into 14 files under `data/rag/` — 2 per agent) so your answers come with receipts, not vibes.
 
 - **Get a grounded strategy council.** Ask `run_agent` — "SHADDAI, I have $5k and a SaaS idea — plan my launch" — and get SHADDAI's orchestration persona **plus** the actual money/strategy passages from ZEROX's KB that the answer should draw on.
 - **Grounded research, cited.** `rag_ask` against ORACLE's KB returns the exact source doc + score behind every claim, then Claude writes the answer from those passages. No hallucinated "well-known" facts — it's grounded in what's actually in the library.
@@ -145,6 +149,5 @@ Logs go to **stderr**; stdout is reserved for the MCP protocol.
 
 ## License
 
-Source-available. You may use this server and its knowledge for your own personal
-or commercial work, but you may not redistribute the code or the knowledge base
-contents in a competing product. See LICENSE.
+Code is MIT; knowledge-base contents under `data/rag/` carry an additional
+no-redistribution restriction. See LICENSE for the exact terms.
